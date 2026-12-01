@@ -322,6 +322,14 @@
         "license": "CC0",
         "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "source": "https://commons.wikimedia.org/wiki/File:Donkey_Cart_Kenya.jpg"
+      },
+      {
+        "src": "/images/animal-health/donkeys/harness-wounds-3.webp",
+        "caption": "A thin working donkey with sores where the harness rubs",
+        "author": "Farhat et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7552282/"
       }
     ],
     "donkeys/hoof-problems": [
@@ -661,6 +669,14 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Pulloroz.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/fowl-typhoid-3.webp",
+        "caption": "Post-mortem: a swollen, dark, bronze-tinged liver",
+        "author": "Saleem et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12664367/"
       }
     ],
     "poultry/gumboro": [
@@ -794,6 +810,22 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "source": "https://commons.wikimedia.org/wiki/File:Day_Old_Pullet_(Chicks).jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/omphalitis-3.webp",
+        "caption": "Chicks with a wet, dirty, scabbed navel and vent area (arrow)",
+        "author": "Ahmed et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13770732/"
+      },
+      {
+        "src": "/images/animal-health/poultry/omphalitis-4.webp",
+        "caption": "Post-mortem: a yolk sac that was never absorbed, inflamed and full of blood vessels (arrow)",
+        "author": "Ahmed et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13770732/"
       }
     ],
     "poultry/poor-eggshell-quality": [
@@ -974,6 +1006,224 @@
         "license": "CC0",
         "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "source": "https://commons.wikimedia.org/wiki/File:Sheep_infested_with_lice(GN04219).jpg"
+      }
+    ],
+    "cattle/cbpp": [
+      {
+        "src": "/images/animal-health/cattle/cbpp-2.webp",
+        "caption": "Post-mortem: a lung wrapped in a thick yellow layer of fibrin",
+        "author": "Di Provvido et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5754378/"
+      },
+      {
+        "src": "/images/animal-health/cattle/cbpp-3.webp",
+        "caption": "Post-mortem: cut lung with the marbled, patchwork look of CBPP",
+        "author": "Di Provvido et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5754378/"
+      }
+    ],
+    "cattle/blackleg": [
+      {
+        "src": "/images/animal-health/cattle/blackleg-2.webp",
+        "caption": "Swelling over the shoulder and down the front leg (arrows)",
+        "author": "Blokhin et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9133737/"
+      },
+      {
+        "src": "/images/animal-health/cattle/blackleg-3.webp",
+        "caption": "Often the first sign: a young animal found dead and swollen",
+        "author": "Mussoyev et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12542868/"
+      },
+      {
+        "src": "/images/animal-health/cattle/blackleg-4.webp",
+        "caption": "Post-mortem: dark, gas-filled muscle (do not open carcasses yourself)",
+        "author": "Mussoyev et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12542868/"
+      }
+    ],
+    "goats/ccpp": [
+      {
+        "src": "/images/animal-health/goats/ccpp-2.webp",
+        "caption": "Post-mortem: yellow fibrin and straw-coloured fluid in the chest (arrows)",
+        "author": "Rahman et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11665336/"
+      }
+    ],
+    "cattle/calf-pneumonia": [
+      {
+        "src": "/images/animal-health/cattle/calf-pneumonia-2.webp",
+        "caption": "Post-mortem: dark, solid front lobes of the lung (arrows) in a calf that died of pneumonia",
+        "author": "Ji et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13584890/"
+      }
+    ],
+    "goats/pregnancy-toxaemia": [
+      {
+        "src": "/images/animal-health/goats/pregnancy-toxaemia-2.webp",
+        "caption": "A heavily pregnant doe down and unable to rise, with nervous signs",
+        "author": "Emam et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13013251/"
+      },
+      {
+        "src": "/images/animal-health/goats/pregnancy-toxaemia-3.webp",
+        "caption": "Post-mortem: a pale, yellow, swollen fatty liver",
+        "author": "Emam et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13013251/"
+      }
+    ],
+    "poultry/mycotoxicosis": [
+      {
+        "src": "/images/animal-health/poultry/mycotoxicosis-2.webp",
+        "caption": "Post-mortem: an enlarged, pale yellow liver (arrows) in a broiler fed aflatoxin",
+        "author": "Hamouda et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834326/"
+      }
+    ],
+    "poultry/infectious-coryza": [
+      {
+        "src": "/images/animal-health/poultry/infectious-coryza-2.webp",
+        "caption": "A layer with a swollen face below the eye",
+        "author": "Muhammad et al.",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4777797/"
+      },
+      {
+        "src": "/images/animal-health/poultry/infectious-coryza-3.webp",
+        "caption": "Badly swollen face and closed eye in an adult bird",
+        "author": "Muhammad et al.",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4777797/"
+      }
+    ],
+    "pigs/african-swine-fever": [
+      {
+        "src": "/images/animal-health/pigs/african-swine-fever-2.webp",
+        "caption": "Post-mortem: a huge, almost black spleen (arrows)",
+        "author": "Narnaware et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12603579/"
+      },
+      {
+        "src": "/images/animal-health/pigs/african-swine-fever-3.webp",
+        "caption": "Post-mortem: dark blood spots all over a kidney",
+        "author": "Hsu et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13541439/"
+      }
+    ],
+    "pigs/pneumonia": [
+      {
+        "src": "/images/animal-health/pigs/pneumonia-2.webp",
+        "caption": "At slaughter: dark, solid patches in the front of the lung (asterisks), typical of enzootic pneumonia",
+        "author": "Hattab et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10747234/"
+      }
+    ],
+    "pigs/cysticercosis": [
+      {
+        "src": "/images/animal-health/pigs/cysticercosis-2.webp",
+        "caption": "Checking under the tongue: a small pale cyst (red arrow) in a heavily infected pig",
+        "author": "Hossain et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12303815/"
+      }
+    ],
+    "pigs/swine-dysentery": [
+      {
+        "src": "/images/animal-health/pigs/swine-dysentery-2.webp",
+        "caption": "Post-mortem: an inflamed large intestine lined with fibrin, mucus and blood (arrows)",
+        "author": "Daniel et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10451556/"
+      }
+    ],
+    "goats/enterotoxaemia": [
+      {
+        "src": "/images/animal-health/goats/enterotoxaemia-2.webp",
+        "caption": "Post-mortem: yellow fluid and fibrin clots around the heart (in a lamb; goats show the same)",
+        "author": "Torii et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13534770/"
+      }
+    ],
+    "pigs/piglet-scours": [
+      {
+        "src": "/images/animal-health/pigs/piglet-scours-2.webp",
+        "caption": "A piglet that died of rotavirus scours: thin, dehydrated and soiled",
+        "author": "Rybkowska et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12567190/"
+      }
+    ],
+    "rabbits/sore-hocks": [
+      {
+        "src": "/images/animal-health/rabbits/sore-hocks-2.webp",
+        "caption": "An early sore hock: a small bald, pink patch under the heel",
+        "author": "Sakcamduang et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767454/"
+      }
+    ],
+    "rabbits/snuffles": [
+      {
+        "src": "/images/animal-health/rabbits/snuffles-2.webp",
+        "caption": "Post-mortem: congested, blotchy lungs when Pasteurella spreads beyond the nose",
+        "author": "Iorgoni et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13211763/"
+      }
+    ],
+    "camels/mange": [
+      {
+        "src": "/images/animal-health/camels/mange-2.webp",
+        "caption": "Thick, wrinkled, crusted skin over the hump, flank and legs",
+        "author": "Ahmed et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7552310/"
+      }
+    ],
+    "cattle/pinkeye": [
+      {
+        "src": "/images/animal-health/cattle/pinkeye-2.webp",
+        "caption": "A cloudy blue-white eye with a corneal ulcer (stained yellow-green by the vet)",
+        "author": "Maier et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8530089/"
       }
     ]
   }

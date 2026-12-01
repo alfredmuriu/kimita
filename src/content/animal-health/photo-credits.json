@@ -1,4 +1,10 @@
 {
+  "camels/calf-diarrhoea": {
+    "author": "Haridy et al.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13579263/"
+  },
   "camels/camel-pox": {
     "author": "Oran Erster et al.",
     "license": "CC BY 4.0",
@@ -10,6 +16,12 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Arabian_Camel_in_Kuwait.jpg"
+  },
+  "camels/mange": {
+    "author": "Christiana et al.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11938839/"
   },
   "camels/tick-infestation": {
     "author": "Hectonichus",
@@ -193,6 +205,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Berbis_froeds_cl%C3%A5s_mwin.jpg"
   },
+  "goats/ccpp": {
+    "author": "Tharwat et al.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12888786/"
+  },
   "goats/foot-rot": {
     "author": "Lucyin",
     "license": "CC BY-SA 4.0",
@@ -241,11 +259,23 @@
     "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Pesse_bedots_Berrichi_schoume.jpg"
   },
+  "goats/pregnancy-toxaemia": {
+    "author": "El-Sayed et al.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12474232/"
+  },
   "goats/white-muscle-disease": {
     "author": "Lucyin",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Agnea_blank%C3%A8s_tch%C3%A5s_%C3%A5rtchou_dos.jpg"
+  },
+  "pigs/african-swine-fever": {
+    "author": "Hsu et al.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13541439/"
   },
   "pigs/erysipelas": {
     "author": "GP MARTINEAU",

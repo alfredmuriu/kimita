@@ -37,8 +37,10 @@ type Row = [id: string, name: string, urgency: Urgency, brief: string, opts?: { 
  */
 // REAL_PHOTOS:START
 const REAL_PHOTOS = new Set<string>([
+  'camels/calf-diarrhoea',
   'camels/camel-pox',
   'camels/healthy',
+  'camels/mange',
   'camels/tick-infestation',
   'cattle/brucellosis',
   'cattle/calf-scours',
@@ -70,6 +72,7 @@ const REAL_PHOTOS = new Set<string>([
   'fish/streptococcosis',
   'fish/white-spot',
   'goats/caseous-lymphadenitis',
+  'goats/ccpp',
   'goats/foot-rot',
   'goats/goat-pox',
   'goats/healthy',
@@ -78,7 +81,9 @@ const REAL_PHOTOS = new Set<string>([
   'goats/mastitis',
   'goats/orf',
   'goats/ppr',
+  'goats/pregnancy-toxaemia',
   'goats/white-muscle-disease',
+  'pigs/african-swine-fever',
   'pigs/erysipelas',
   'pigs/foot-and-mouth-disease',
   'pigs/healthy',
