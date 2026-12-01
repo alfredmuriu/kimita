@@ -14,3 +14,11 @@ docs/
 
 # Local Claude Code config (may contain secrets — never commit)
 .claude/
+
+# Vercel CLI link artifact (contains project/org ids)
+.vercel/
+
+.vercel
+
+# Local demo using third-party (TNAU) images, not for production
+animal-health-video-demo/

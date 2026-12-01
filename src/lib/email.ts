@@ -68,13 +68,19 @@ export async function sendPublishNotification(
   success: boolean,
   errorMessage?: string
 ): Promise<void> {
+  // Publish notifications fire on EVERY publish attempt, success or failure, from
+  // all four publish routes — easily dozens a week. They are an operator signal,
+  // not a business one, so they must never reach shared or leadership inboxes.
+  // This used to fall back to ['info@agrikima.co.ke', 'justin@agrikima.co.ke'],
+  // which meant clearing AGENT_NOTIFY_EMAILS would silently redirect the whole
+  // firehose at the company inbox instead of muting it. The default is now the
+  // single operator address, matching the blog alerts in
+  // api/cron/generate-blog/route.ts.
   const envRecipients = (process.env.AGENT_NOTIFY_EMAILS || '')
     .split(',')
     .map((e) => e.trim())
     .filter(Boolean)
-  const recipients = envRecipients.length
-    ? envRecipients
-    : ['info@agrikima.co.ke', 'justin@agrikima.co.ke']
+  const recipients = envRecipients.length ? envRecipients : ['alfred@agrikima.co.ke']
 
   const preview = postContent.slice(0, 200) + (postContent.length > 200 ? '…' : '')
   const statusColor = success ? '#16a34a' : '#dc2626'

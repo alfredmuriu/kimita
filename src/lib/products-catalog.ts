@@ -19,7 +19,7 @@ export const PRODUCT_CATALOG: CatalogEntry[] = [
   { name: 'RE-COVER', slug: 're-cover', purpose: 'Rehydration + heat-stress relief oral solution' },
   { name: 'OPTIMUM24', slug: 'optimum-24', purpose: 'Heat-stress supplement with paracetamol for fever' },
   { name: 'ANTISTRS-300', slug: 'antistrs-300', purpose: 'Anti-stress supplement for transport/vaccination/heat' },
-  { name: 'MIX5', slug: 'mix-5', purpose: 'Multi-vitamin/mineral pre-mix for poultry' },
+  { name: 'MIX5', slug: 'mix-5', purpose: '5 plant extracts — relieves respiratory problems, heat stress and post-vaccination reactions (poultry & livestock)' },
   { name: 'AGRISTARTER', slug: 'agristarter', purpose: 'Chick starter additive (first 14 days)' },
   { name: 'AGRIGROWER', slug: 'agrigrower', purpose: 'Grower phase additive (14–28 days)' },
   { name: 'AGRIFINISHER', slug: 'agrifinisher', purpose: 'Broiler finisher additive (28–42 days) — weight + meat quality' },
@@ -66,7 +66,7 @@ export const CATALOGUE_MESSAGE = `Karibu Agrikima! Here's a quick look at our na
 *TONICS & VITAMINS*
 • AGRITONIC — liquid tonic for appetite & growth
 • AGRIVITAM — vitamin + mineral supplement
-• MIX5 — multi-vitamin/mineral pre-mix
+• MIX5 — plant-extract respiratory & heat-stress support
 • AD3E 100/20/20 — vitamin A/D3/E deficiency fix
 
 *GROWTH-STAGE FEEDS*
