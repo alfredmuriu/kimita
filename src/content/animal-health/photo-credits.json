@@ -95,6 +95,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:M%C3%A5_d%27_araedje_vatche_volant_boerler.jpg"
   },
+  "cattle/retained-placenta": {
+    "author": "Larry Lamsa",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Afterbirth_of_cow.jpg"
+  },
   "cattle/ringworm": {
     "author": "Lucyin",
     "license": "CC BY-SA 3.0",
@@ -247,6 +253,11 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Rouget_vivant_1.JPG"
   },
+  "pigs/foot-and-mouth-disease": {
+    "author": "J. A. House and C. A. House",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Diseases_of_Swine_25-4.png"
+  },
   "pigs/healthy": {
     "author": "Frosinatim",
     "license": "CC BY-SA 3.0",
@@ -258,6 +269,17 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Yorkshire_pigs_at_animal_sanctuary.jpg"
+  },
+  "pigs/internal-worms": {
+    "author": "Alan R Walker",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ascaris-suum.jpg"
+  },
+  "pigs/poor-sow-fertility": {
+    "author": "W. L. Mengeling",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Diseases_of_Swine_17-6.png"
   },
   "pigs/tail-biting": {
     "author": "Dingar",
@@ -280,6 +302,18 @@
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Cocsidi%C3%B4ze_boigne_boyea2.jpg"
+  },
+  "poultry/crd": {
+    "author": "Василюк Олексій",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0_%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%B0_-_%D1%81%D0%B8%D0%BC%D0%BF%D1%82%D0%BE%D0%BC_%D0%BC%D1%96%D0%BA%D0%BE%D0%BF%D0%BB%D0%B0%D0%B7%D0%BC%D0%BE%D0%B7%D1%83_%D0%BA%D1%83%D1%80%D0%B5%D0%B9.jpg"
+  },
+  "poultry/egg-binding": {
+    "author": "Roberto J. Galindo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Oviduct_prolapse_hen.JPG"
   },
   "poultry/feather-pecking": {
     "author": "Otwarte Klatki",
@@ -353,6 +387,12 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Poyon_17dj_mancance_riboflavene.JPG"
   },
+  "rabbits/gut-stasis": {
+    "author": "Uwe Gille",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Magentympanie-Kaninchen.jpg"
+  },
   "rabbits/healthy": {
     "author": "Kathy Shea",
     "license": "Public domain",
@@ -369,6 +409,12 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:FCO-brebis.jpg"
+  },
+  "sheep/enterotoxaemia": {
+    "author": "Lucyin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tocsiboylite_cur%C3%AAye.jpg"
   },
   "sheep/fly-strike": {
     "author": "CSIRO",

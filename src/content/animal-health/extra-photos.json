@@ -36,6 +36,651 @@
     }
   ],
   "gallery": {
+    "camels/skin-necrosis": [
+      {
+        "src": "/images/animal-health/camels/skin-necrosis-2.webp",
+        "caption": "Vets at Archer's Post, Samburu, holding a camel down to clean and treat an abscess",
+        "author": "U.S. Army photo by Staff Sgt. Josiah Jenkins",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:US,_Kenya_veterinarians_treat_local_animals_during_Justified_Accord_(8882982).jpg"
+      }
+    ],
+    "cattle/east-coast-fever": [
+      {
+        "src": "/images/animal-health/cattle/east-coast-fever-2.webp",
+        "caption": "Brown ear ticks packed inside a calf's ear. These ticks spread East Coast Fever",
+        "author": "Alan R Walker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rhipicephalus-appendiculatus-calf-ear.jpg"
+      },
+      {
+        "src": "/images/animal-health/cattle/east-coast-fever-3.webp",
+        "caption": "High fever: 41.9 °C. Normal is 38–39.5 °C, so check the temperature of any dull animal",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Five_crexho%C3%BBles_41,9%C2%B0C1.jpg"
+      }
+    ],
+    "cattle/foot-and-mouth-disease": [
+      {
+        "src": "/images/animal-health/cattle/foot-and-mouth-disease-2.webp",
+        "caption": "A burst blister on the gum: raw red patches where the skin has peeled off",
+        "author": "Unknown author",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Foot_and_mouth_disease_in_mouth.jpg"
+      },
+      {
+        "src": "/images/animal-health/cattle/foot-and-mouth-disease-3.webp",
+        "caption": "Large raw sore on the tongue after the blisters burst",
+        "author": "dr. D. Denev",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:FMD_Rz.JPG"
+      },
+      {
+        "src": "/images/animal-health/cattle/foot-and-mouth-disease-4.webp",
+        "caption": "An ulcer in the cleft between the claws, which makes the cow lame",
+        "author": "Izvora",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:FMD_Ki_6.JPG"
+      },
+      {
+        "src": "/images/animal-health/cattle/foot-and-mouth-disease-5.webp",
+        "caption": "Blisters and sores on the teats; the cow kicks at milking",
+        "author": "Izvora",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:FMD_Rz_2.JPG"
+      }
+    ],
+    "cattle/foot-rot": [
+      {
+        "src": "/images/animal-health/cattle/foot-rot-2.webp",
+        "caption": "Foot rot: the foot swells above the hoof and the claws spread apart (arrows)",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Blanc_m%C3%A5_%C3%A5mea_fritches.jpeg"
+      },
+      {
+        "src": "/images/animal-health/cattle/foot-rot-3.webp",
+        "caption": "A growth between the claws (arrow), another common cause of lameness",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Crexhance_inte_ongletes_fritche.jpeg"
+      }
+    ],
+    "cattle/heartwater": [
+      {
+        "src": "/images/animal-health/cattle/heartwater-2.webp",
+        "caption": "Bont ticks (large, with coloured backs) feeding on a steer. These ticks spread heartwater",
+        "author": "Alan R Walker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Amblyomma-variegatum-adullts-steer.jpg"
+      }
+    ],
+    "cattle/liver-fluke": [
+      {
+        "src": "/images/animal-health/cattle/liver-fluke-2.webp",
+        "caption": "Bottle jaw: a soft, cold swelling under the jaw from heavy fluke infection",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dewe_vatche_botaye-fritche.jpeg"
+      },
+      {
+        "src": "/images/animal-health/cattle/liver-fluke-3.webp",
+        "caption": "A cow's liver with thick, hard bile ducts (yellow), the damage flukes leave behind",
+        "author": "Museo de Ciencias Naturales “Dr. José Squadrone”",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:R%C3%A9plica_en_yeso_de_un_h%C3%ADgado_bovino_con_distomatosis_(Colecci%C3%B3n_Squadrone).jpg"
+      }
+    ],
+    "cattle/lumpy-skin-disease": [
+      {
+        "src": "/images/animal-health/cattle/lumpy-skin-disease-2.webp",
+        "caption": "A calf covered in firm round lumps all over the body",
+        "author": "Pavanaja",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lumpy_Skin_Disease_01.jpg"
+      },
+      {
+        "src": "/images/animal-health/cattle/lumpy-skin-disease-3.webp",
+        "caption": "Lumps of different sizes spread across the skin",
+        "author": "Koh, Eileen Y. et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Lumpy_Skin_disease_vetsci-12-01108-g001a.png"
+      }
+    ],
+    "cattle/mastitis": [
+      {
+        "src": "/images/animal-health/cattle/mastitis-2.webp",
+        "caption": "Yellow clots in the first squirts of milk: check every quarter before milking",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mamite_gros_matons.jpg"
+      },
+      {
+        "src": "/images/animal-health/cattle/mastitis-3.webp",
+        "caption": "Small white flakes in the milk, an early sign",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mamite_pitits_matons.jpg"
+      },
+      {
+        "src": "/images/animal-health/cattle/mastitis-4.webp",
+        "caption": "Watery yellow milk from an infected quarter (left) next to normal milk (right)",
+        "author": "EL MONTACER Kaoutar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Comparaison_lait_mammiteux_et_normal.jpg"
+      },
+      {
+        "src": "/images/animal-health/cattle/mastitis-5.webp",
+        "caption": "Gangrenous mastitis: the quarter turns dark blue-purple and cold. Call the vet at once",
+        "author": "Mohammad Golkar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cow_Gangrenous_mastitis.jpg"
+      }
+    ],
+    "cattle/milk-fever": [
+      {
+        "src": "/images/animal-health/cattle/milk-fever-2.webp",
+        "caption": "Down soon after calving: the cow lies on her chest and cannot get up",
+        "author": "L. Mahin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Touma_vel%C3%AAye_ledjir.jpg"
+      },
+      {
+        "src": "/images/animal-health/cattle/milk-fever-3.webp",
+        "caption": "Severe case: flat on her side with the head pulled back. Without calcium she will die",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Touma_vel%C3%AAyes_est%C3%A5de3.JPG"
+      },
+      {
+        "src": "/images/animal-health/cattle/milk-fever-4.webp",
+        "caption": "Cold to the touch: 36 °C, well below the normal 38–39.5 °C",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Touma_vel%C3%AAyes_36%C2%B0C.JPG"
+      },
+      {
+        "src": "/images/animal-health/cattle/milk-fever-5.webp",
+        "caption": "The same cow grazing half an hour after calcium was given into the vein",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vatche_waidiant.jpg"
+      }
+    ],
+    "cattle/rabies": [
+      {
+        "src": "/images/animal-health/cattle/rabies-2.webp",
+        "caption": "Long strings of saliva drooling from the mouth. Do not put your hand in its mouth",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Vatche_gletaedje_m%C3%A5_d%27_araedje.jpg"
+      },
+      {
+        "src": "/images/animal-health/cattle/rabies-3.webp",
+        "caption": "A calf bellowing again and again",
+        "author": "L. Mahin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Rabies_in_a_calve_-_bellowing.jpg"
+      },
+      {
+        "src": "/images/animal-health/cattle/rabies-4.webp",
+        "caption": "Late stage: the cow goes down, paralysed, and cannot rise",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:M%C3%A5_araedje_saye_%C3%A5_tch%C3%A9n_vatche_co%C3%BBtcheye.jpg"
+      }
+    ],
+    "cattle/ringworm": [
+      {
+        "src": "/images/animal-health/cattle/ringworm-2.webp",
+        "caption": "Round, grey, crusty hairless patches around the eye",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2_dieles_mashale.jpg"
+      },
+      {
+        "src": "/images/animal-health/cattle/ringworm-3.webp",
+        "caption": "Many patches on the head and neck of a young animal",
+        "author": "EL MONTACER Kaoutar",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Teigne_bovine_vue_lat%C3%A9rale.jpg"
+      },
+      {
+        "src": "/images/animal-health/cattle/ringworm-4.webp",
+        "caption": "A patch on the withers",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Diele_vea_waerot.jpg"
+      },
+      {
+        "src": "/images/animal-health/cattle/ringworm-5.webp",
+        "caption": "Ringworm caught by a person from an infected calf. Wear gloves and wash your hands",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Diele_djin-rac.jpg"
+      }
+    ],
+    "cattle/tick-infestation": [
+      {
+        "src": "/images/animal-health/cattle/tick-infestation-2.webp",
+        "caption": "Heavy tick load under the belly and between the legs",
+        "author": "Исканцев олег",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_%D0%BA%D0%BB%D0%B5%D1%89%D0%B8_006.jpg"
+      },
+      {
+        "src": "/images/animal-health/cattle/tick-infestation-3.webp",
+        "caption": "Prevention: cattle walking through a dip bath to kill ticks",
+        "author": "Alan R Walker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dipbath-cattle.jpg"
+      },
+      {
+        "src": "/images/animal-health/cattle/tick-infestation-4.webp",
+        "caption": "Ticks clustered on the udder and between the hind legs",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Boschet_Hyalomma_ayinne_vea2.jpg"
+      }
+    ],
+    "donkeys/harness-wounds": [
+      {
+        "src": "/images/animal-health/donkeys/harness-wounds-2.webp",
+        "caption": "A working donkey in Ongata Rongai. Soft padding under the harness and straps helps stop rubbing sores",
+        "author": "safaritravelplus",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Donkey_Cart_Kenya.jpg"
+      }
+    ],
+    "donkeys/hoof-problems": [
+      {
+        "src": "/images/animal-health/donkeys/hoof-problems-2.webp",
+        "caption": "A hoof abscess that has burst out at the top of the hoof wall (in a horse)",
+        "author": "Hanka200115",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Absces.JPG"
+      }
+    ],
+    "donkeys/strangles": [
+      {
+        "src": "/images/animal-health/donkeys/strangles-2.webp",
+        "caption": "A hot, painful swelling between the jaws (in a horse; donkeys show the same)",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Go%C3%BBmes_guinglon_badjawrece.jpg"
+      },
+      {
+        "src": "/images/animal-health/donkeys/strangles-3.webp",
+        "caption": "The swollen gland under the jaw has burst and is draining pus. Isolate the animal",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Go%C3%BBmes_crexhio%C3%BBle_traw%C3%AAye.jpg"
+      },
+      {
+        "src": "/images/animal-health/donkeys/strangles-4.webp",
+        "caption": "A pony a week into strangles: swollen throat, head held low",
+        "author": "AkaEmma at English Wikipedia",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Shetland_pony_with_strangles.jpg"
+      }
+    ],
+    "goats/caseous-lymphadenitis": [
+      {
+        "src": "/images/animal-health/goats/caseous-lymphadenitis-2.webp",
+        "caption": "An abscess that has burst below the ear",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cl%C3%A5s_froumadjrece_berbis_djoixhe_oraye.jpg"
+      },
+      {
+        "src": "/images/animal-health/goats/caseous-lymphadenitis-3.webp",
+        "caption": "The thick, cheesy pus inside a CL abscess. Burn it; it contaminates the ground",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Froeds_cl%C3%A5s_berbis_matire_froumadjrece.jpg"
+      },
+      {
+        "src": "/images/animal-health/goats/caseous-lymphadenitis-4.webp",
+        "caption": "Swellings at the lymph nodes (arrows): below the ear, at the shoulder and in front of the hind leg",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Berbis_froeds_cl%C3%A5s_(fritches).jpg"
+      }
+    ],
+    "goats/heartwater": [
+      {
+        "src": "/images/animal-health/goats/heartwater-2.webp",
+        "caption": "Post-mortem: fluid around the heart of a goat that died of heartwater, which gives the disease its name",
+        "author": "Alan R Walker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ehrlichia-ruminantium-heartwater.jpg"
+      }
+    ],
+    "goats/mange": [
+      {
+        "src": "/images/animal-health/goats/mange-2.webp",
+        "caption": "Mange on the head: thick, wrinkled, crusty skin with hair loss",
+        "author": "Alan R Walker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sarcoptic-mange-head-of-goat-2.jpg"
+      }
+    ],
+    "goats/mastitis": [
+      {
+        "src": "/images/animal-health/goats/mastitis-2.webp",
+        "caption": "Severe mastitis in a ewe: one half of the udder is hard and swollen with an open sore",
+        "author": "Jóna Þórunn",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jugurbolga.JPG"
+      }
+    ],
+    "goats/orf": [
+      {
+        "src": "/images/animal-health/goats/orf-2.webp",
+        "caption": "Crusty scabs on the lips and nose of a young animal; it may stop sucking",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ploketes_volantes_lepes2.JPG"
+      },
+      {
+        "src": "/images/animal-health/goats/orf-3.webp",
+        "caption": "Thick scabs spreading over the lips, nose and face (in a sheep)",
+        "author": "Dnatheist at English Wikipedia",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Sheep_with_orf.jpg"
+      },
+      {
+        "src": "/images/animal-health/goats/orf-4.webp",
+        "caption": "Orf on a person's finger, caught from an infected animal. Wear gloves",
+        "author": "Mohammad2018",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Orf_disease_new_photo_to_avoid_wrong_diagnosis.jpg"
+      }
+    ],
+    "goats/ppr": [
+      {
+        "src": "/images/animal-health/goats/ppr-2.webp",
+        "caption": "Thick, crusty discharge blocking the nose (PPR in a sheep; goats show the same signs)",
+        "author": "L. Mahin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pesse_bedots_souw%C3%AAye_n%C3%A5ze.jpg"
+      },
+      {
+        "src": "/images/animal-health/goats/ppr-3.webp",
+        "caption": "Scabs at the corners of the mouth and on the lips",
+        "author": "L. Mahin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pesse_bedots_riwerixhaedje_crapes.jpg"
+      },
+      {
+        "src": "/images/animal-health/goats/ppr-4.webp",
+        "caption": "Red, sore gums with dead tissue; the animal stops eating",
+        "author": "L. Mahin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pesse_berbis_efouwaedje_djincive_dints.jpg"
+      },
+      {
+        "src": "/images/animal-health/goats/ppr-5.webp",
+        "caption": "Watery diarrhoea soiling the hindquarters (green arrow)",
+        "author": "photographed by Dr Berrichi, pedagogical arrows by User:Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Pesse_bedots_Berrichi_biesse_fritches.jpg"
+      }
+    ],
+    "goats/white-muscle-disease": [
+      {
+        "src": "/images/animal-health/goats/white-muscle-disease-2.webp",
+        "caption": "A weak lamb standing hunched with stiff legs",
+        "author": "L. Mahin",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Blank%C3%A8s_tch%C3%A5s_agnea1.jpg"
+      },
+      {
+        "src": "/images/animal-health/goats/white-muscle-disease-3.webp",
+        "caption": "Too weak to stand properly: it knuckles over and struggles to reach the ground",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Agnea_blank%C3%A8s_tch%C3%A5s_presse_a_toumer.jpg"
+      }
+    ],
+    "pigs/erysipelas": [
+      {
+        "src": "/images/animal-health/pigs/erysipelas-2.webp",
+        "caption": "The classic diamond-shaped raised patches on the skin",
+        "author": "R. L. Wood",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Diseases_of_Swine_31-2.png"
+      }
+    ],
+    "pigs/foot-and-mouth-disease": [
+      {
+        "src": "/images/animal-health/pigs/foot-and-mouth-disease-2.webp",
+        "caption": "Day one: pale, raised blisters on the snout (arrows)",
+        "author": "J. A. House and C. A. House",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Diseases_of_Swine_25-3.png"
+      },
+      {
+        "src": "/images/animal-health/pigs/foot-and-mouth-disease-3.webp",
+        "caption": "Blisters breaking at the top of the hoof (A, B); the pig limps and lies down a lot",
+        "author": "J. A. House and C. A. House",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Diseases_of_Swine_25-2.png"
+      }
+    ],
+    "pigs/internal-worms": [
+      {
+        "src": "/images/animal-health/pigs/internal-worms-2.webp",
+        "caption": "A male and a female roundworm beside a coin for size",
+        "author": "VlaminckJ",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Asuum_male_and_female.jpg"
+      }
+    ],
+    "poultry/avian-influenza": [
+      {
+        "src": "/images/animal-health/poultry/avian-influenza-2.webp",
+        "caption": "Red-purple bleeding under the skin of the legs",
+        "author": "USDA file photo",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Discolored_chicken_legs.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/avian-influenza-3.webp",
+        "caption": "Gasping with the beak open and eyes half closed",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gripe_poyes_H9N2_poyons_22dj_houmaedje_betch_%C3%A5_l%C3%A5dje_ouy_mitan_cl%C3%B4s.jpg"
+      }
+    ],
+    "poultry/coccidiosis": [
+      {
+        "src": "/images/animal-health/poultry/coccidiosis-2.webp",
+        "caption": "Hunched broiler, with bloody droppings beside it",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coccidi%C3%B4ze_sblarixhaedje_houf%C3%A8s_plomes.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/coccidiosis-3.webp",
+        "caption": "Post-mortem: caeca swollen and filled with blood",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cocsidi%C3%B4ze_boigne_boyea1.jpg"
+      }
+    ],
+    "poultry/colibacillosis": [
+      {
+        "src": "/images/animal-health/poultry/colibacillosis-2.webp",
+        "caption": "Sick broiler standing hunched by the drinker",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Colibacil%C3%B4ze_polet_pindant_d%27_l%27_aiye.JPG"
+      },
+      {
+        "src": "/images/animal-health/poultry/colibacillosis-3.webp",
+        "caption": "Post-mortem: a white film over the liver",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Colibacil%C3%B4ze_drovaedje_perifoetite_fritche.jpg"
+      }
+    ],
+    "poultry/crd": [
+      {
+        "src": "/images/animal-health/poultry/crd-3.webp",
+        "caption": "A dull, fluffed-up layer with mycoplasmosis",
+        "author": "Василюк Олексій",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BA%D0%BE%D0%BF%D0%BB%D0%B0%D0%B7%D0%BC%D0%BE%D0%B7_%D1%83_%D0%BA%D1%83%D1%80%D0%B5%D0%B9_%D0%9B%D0%BE%D0%BC%D0%B0%D0%BD_%D0%91%D1%80%D0%B0%D1%83%D0%BD.jpg"
+      }
+    ],
+    "poultry/feather-pecking": [
+      {
+        "src": "/images/animal-health/poultry/feather-pecking-2.webp",
+        "caption": "A low-ranking hen with feathers pulled out by flock mates",
+        "author": "VanTucky",
+        "license": "CC BY 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bottom_rank_hen.JPG"
+      }
+    ],
+    "poultry/fowl-cholera": [
+      {
+        "src": "/images/animal-health/poultry/fowl-cholera-2.webp",
+        "caption": "Swollen, damaged wattles and comb in a hen",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Colera_poyes_parintreces_cresse_gorlete_poye.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/fowl-cholera-3.webp",
+        "caption": "Green, watery droppings",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Colera_poyes_parintreces_schite.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/fowl-cholera-4.webp",
+        "caption": "A bird that died of fowl cholera, with the vent soiled by green diarrhoea",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Colera_poyes_parintreces_mannixaedje_dir%C3%AE.jpg"
+      }
+    ],
+    "poultry/fowl-pox": [
+      {
+        "src": "/images/animal-health/poultry/fowl-pox-2.webp",
+        "caption": "Wart-like scabs on the comb and face, with a sore eye",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ploketes_volantes_cok_parintrece_avou_djontivite.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/fowl-pox-3.webp",
+        "caption": "Scabs over the comb and face of a village hen",
+        "author": "Ton Rulkens from Mozambique",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Village_poultry_5_(4332620680).jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/fowl-pox-4.webp",
+        "caption": "Pox scabs around a chick's beak and eyes",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plokes_poyon_do_dzeu.jpg"
+      }
+    ],
+    "poultry/fowl-typhoid": [
+      {
+        "src": "/images/animal-health/poultry/fowl-typhoid-2.webp",
+        "caption": "Sick birds sitting dull and hunched by the drinker",
+        "author": "Erkinov SHokhbos",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pulloroz.jpg"
+      }
+    ],
+    "poultry/gumboro": [
+      {
+        "src": "/images/animal-health/poultry/gumboro-2.webp",
+        "caption": "Ruffled, sleepy-looking bird, a common early sign",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ary-mqernes.JPG"
+      },
+      {
+        "src": "/images/animal-health/poultry/gumboro-3.webp",
+        "caption": "Post-mortem: swollen bursa with yellow jelly around it",
+        "author": "Lucien Mahin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Boursite_houz%C3%AAye_bo%C3%BBsse.JPG"
+      }
+    ],
     "poultry/healthy": [
       {
         "src": "/images/animal-health/poultry/healthy-2.webp",
@@ -60,57 +705,14 @@
         "source": "https://commons.wikimedia.org/wiki/File:Baby_chickens_in_a_grower_broiler_house._(25018838441).jpg"
       }
     ],
-    "poultry/newcastle-disease": [
+    "poultry/heat-stress": [
       {
-        "src": "/images/animal-health/poultry/newcastle-disease-2.webp",
-        "caption": "Twisted neck in a bird that died of Newcastle disease",
-        "author": "Siyabulela Manuel Wase",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Newcastle_disease_in_poultry.jpeg"
-      },
-      {
-        "src": "/images/animal-health/poultry/newcastle-disease-3.webp",
-        "caption": "Prevention: one drop of vaccine in the eye protects against Newcastle disease",
-        "author": "Department of Foreign Affairs and Trade",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:AUSAID_-_MOZAMBIQUE_(10667198434).jpg"
-      }
-    ],
-    "poultry/avian-influenza": [
-      {
-        "src": "/images/animal-health/poultry/avian-influenza-2.webp",
-        "caption": "Red-purple bleeding under the skin of the legs",
-        "author": "USDA file photo",
-        "license": "Public domain",
-        "source": "https://commons.wikimedia.org/wiki/File:Discolored_chicken_legs.jpg"
-      },
-      {
-        "src": "/images/animal-health/poultry/avian-influenza-3.webp",
-        "caption": "Gasping with the beak open and eyes half closed",
-        "author": "Lucyin",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Gripe_poyes_H9N2_poyons_22dj_houmaedje_betch_%C3%A5_l%C3%A5dje_ouy_mitan_cl%C3%B4s.jpg"
-      }
-    ],
-    "poultry/gumboro": [
-      {
-        "src": "/images/animal-health/poultry/gumboro-2.webp",
-        "caption": "Ruffled, sleepy-looking bird, a common early sign",
-        "author": "Lucyin",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Ary-mqernes.JPG"
-      },
-      {
-        "src": "/images/animal-health/poultry/gumboro-3.webp",
-        "caption": "Post-mortem: swollen bursa with yellow jelly around it",
-        "author": "Lucien Mahin",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Boursite_houz%C3%AAye_bo%C3%BBsse.JPG"
+        "src": "/images/animal-health/poultry/heat-stress-2.webp",
+        "caption": "Prevention: big fans pull fresh air through the poultry house",
+        "author": "Alabama Extension",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Poultry_House_Fans.jpg"
       }
     ],
     "poultry/infectious-bronchitis": [
@@ -156,102 +758,32 @@
         "source": "https://commons.wikimedia.org/wiki/File:Maladeye_Marek_2_niers_siyatikes.jpg"
       }
     ],
-    "poultry/fowl-pox": [
+    "poultry/mites-and-lice": [
       {
-        "src": "/images/animal-health/poultry/fowl-pox-2.webp",
-        "caption": "Wart-like scabs on the comb and face, with a sore eye",
-        "author": "Lucyin",
+        "src": "/images/animal-health/poultry/mites-and-lice-2.webp",
+        "caption": "Poultry red mite, greatly magnified",
+        "author": "Daktaridudu",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Ploketes_volantes_cok_parintrece_avou_djontivite.jpg"
-      },
-      {
-        "src": "/images/animal-health/poultry/fowl-pox-3.webp",
-        "caption": "Scabs over the comb and face of a village hen",
-        "author": "Ton Rulkens from Mozambique",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Village_poultry_5_(4332620680).jpg"
-      },
-      {
-        "src": "/images/animal-health/poultry/fowl-pox-4.webp",
-        "caption": "Pox scabs around a chick's beak and eyes",
-        "author": "Lucyin",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Plokes_poyon_do_dzeu.jpg"
+        "source": "https://commons.wikimedia.org/wiki/File:Dermanyssus_mite_of_birds.jpg"
       }
     ],
-    "poultry/coccidiosis": [
+    "poultry/newcastle-disease": [
       {
-        "src": "/images/animal-health/poultry/coccidiosis-2.webp",
-        "caption": "Hunched broiler, with bloody droppings beside it",
-        "author": "Lucyin",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Coccidi%C3%B4ze_sblarixhaedje_houf%C3%A8s_plomes.jpg"
-      },
-      {
-        "src": "/images/animal-health/poultry/coccidiosis-3.webp",
-        "caption": "Post-mortem: caeca swollen and filled with blood",
-        "author": "Lucyin",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Cocsidi%C3%B4ze_boigne_boyea1.jpg"
-      }
-    ],
-    "poultry/crd": [
-      {
-        "src": "/images/animal-health/poultry/crd-2.webp",
-        "caption": "Swollen sinuses below the eye, sometimes called 'owl head'",
-        "author": "Василюк Олексій",
+        "src": "/images/animal-health/poultry/newcastle-disease-2.webp",
+        "caption": "Twisted neck in a bird that died of Newcastle disease",
+        "author": "Siyabulela Manuel Wase",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0_%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%B0_-_%D1%81%D0%B8%D0%BC%D0%BF%D1%82%D0%BE%D0%BC_%D0%BC%D1%96%D0%BA%D0%BE%D0%BF%D0%BB%D0%B0%D0%B7%D0%BC%D0%BE%D0%B7%D1%83_%D0%BA%D1%83%D1%80%D0%B5%D0%B9.jpg"
+        "source": "https://commons.wikimedia.org/wiki/File:Newcastle_disease_in_poultry.jpeg"
       },
       {
-        "src": "/images/animal-health/poultry/crd-3.webp",
-        "caption": "A dull, fluffed-up layer with mycoplasmosis",
-        "author": "Василюк Олексій",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BA%D0%BE%D0%BF%D0%BB%D0%B0%D0%B7%D0%BC%D0%BE%D0%B7_%D1%83_%D0%BA%D1%83%D1%80%D0%B5%D0%B9_%D0%9B%D0%BE%D0%BC%D0%B0%D0%BD_%D0%91%D1%80%D0%B0%D1%83%D0%BD.jpg"
-      }
-    ],
-    "poultry/fowl-cholera": [
-      {
-        "src": "/images/animal-health/poultry/fowl-cholera-2.webp",
-        "caption": "Swollen, damaged wattles and comb in a hen",
-        "author": "Lucyin",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Colera_poyes_parintreces_cresse_gorlete_poye.jpg"
-      },
-      {
-        "src": "/images/animal-health/poultry/fowl-cholera-3.webp",
-        "caption": "Green, watery droppings",
-        "author": "Lucyin",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Colera_poyes_parintreces_schite.jpg"
-      }
-    ],
-    "poultry/colibacillosis": [
-      {
-        "src": "/images/animal-health/poultry/colibacillosis-2.webp",
-        "caption": "Sick broiler standing hunched by the drinker",
-        "author": "Lucyin",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Colibacil%C3%B4ze_polet_pindant_d%27_l%27_aiye.JPG"
-      },
-      {
-        "src": "/images/animal-health/poultry/colibacillosis-3.webp",
-        "caption": "Post-mortem: a white film over the liver",
-        "author": "Lucyin",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Colibacil%C3%B4ze_drovaedje_perifoetite_fritche.jpg"
+        "src": "/images/animal-health/poultry/newcastle-disease-3.webp",
+        "caption": "Prevention: one drop of vaccine in the eye protects against Newcastle disease",
+        "author": "Department of Foreign Affairs and Trade",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:AUSAID_-_MOZAMBIQUE_(10667198434).jpg"
       }
     ],
     "poultry/omphalitis": [
@@ -264,14 +796,22 @@
         "source": "https://commons.wikimedia.org/wiki/File:Day_Old_Pullet_(Chicks).jpg"
       }
     ],
-    "poultry/heat-stress": [
+    "poultry/poor-eggshell-quality": [
       {
-        "src": "/images/animal-health/poultry/heat-stress-2.webp",
-        "caption": "Prevention: big fans pull fresh air through the poultry house",
-        "author": "Alabama Extension",
+        "src": "/images/animal-health/poultry/poor-eggshell-quality-2.webp",
+        "caption": "A wrinkled shell",
+        "author": "Copyleft",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Organic_chicken_eggs.JPG"
+      },
+      {
+        "src": "/images/animal-health/poultry/poor-eggshell-quality-3.webp",
+        "caption": "A rough shell with chalky lumps",
+        "author": "Smallman12q",
         "license": "CC0",
         "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source": "https://commons.wikimedia.org/wiki/File:Poultry_House_Fans.jpg"
+        "source": "https://commons.wikimedia.org/wiki/File:Strange_brown_egg.jpg"
       }
     ],
     "poultry/vitamin-deficiency": [
@@ -300,62 +840,140 @@
         "source": "https://commons.wikimedia.org/wiki/File:Mancance_biyotene_crapes_2pates.jpg"
       }
     ],
-    "poultry/poor-eggshell-quality": [
+    "rabbits/healthy": [
       {
-        "src": "/images/animal-health/poultry/poor-eggshell-quality-2.webp",
-        "caption": "A wrinkled shell",
-        "author": "Copyleft",
+        "src": "/images/animal-health/rabbits/healthy-2.webp",
+        "caption": "Healthy young rabbits: bright eyes, upright ears, clean noses and glossy coats",
+        "author": "Besovich",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Organic_chicken_eggs.JPG"
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D0%BE%D0%BB%D0%B8%D0%BA%D0%B8_%D0%9D%D0%97%D0%9A_%D1%81%D0%B0%D0%BC%D0%BA%D0%B0_%D1%81_%D0%BA%D1%80%D0%BE%D0%BB%D1%8C%D1%87%D0%B0%D1%82%D0%B0%D0%BC%D0%B8.jpg"
+      }
+    ],
+    "sheep/bluetongue": [
+      {
+        "src": "/images/animal-health/sheep/bluetongue-2.webp",
+        "caption": "A sick sheep standing hunched and stiff, unwilling to walk because of sore feet",
+        "author": "CSIRO",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_1264_Bluetongue_disease_in_sheep.jpg"
       },
       {
-        "src": "/images/animal-health/poultry/poor-eggshell-quality-3.webp",
-        "caption": "A rough shell with chalky lumps",
-        "author": "Smallman12q",
-        "license": "CC0",
-        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source": "https://commons.wikimedia.org/wiki/File:Strange_brown_egg.jpg"
+        "src": "/images/animal-health/sheep/bluetongue-3.webp",
+        "caption": "Cattle can carry bluetongue too: crusty, sore muzzle",
+        "author": "Fourrure (http://www.boulesdefourrure.fr)",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:FCO_-_bovin_-_s%C3%A9rotype_1.jpg"
       }
     ],
-    "poultry/mites-and-lice": [
+    "sheep/enterotoxaemia": [
       {
-        "src": "/images/animal-health/poultry/mites-and-lice-2.webp",
-        "caption": "Poultry red mite, greatly magnified",
-        "author": "Daktaridudu",
+        "src": "/images/animal-health/sheep/enterotoxaemia-2.webp",
+        "caption": "Post-mortem: red, inflamed gut in a sheep that died of enterotoxaemia",
+        "author": "Lucyin",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Dermanyssus_mite_of_birds.jpg"
+        "source": "https://commons.wikimedia.org/wiki/File:Glande_boyelrece_houz%C3%AAye_tocsiboylite.jpg"
       }
     ],
-    "poultry/feather-pecking": [
+    "sheep/foot-rot": [
       {
-        "src": "/images/animal-health/poultry/feather-pecking-2.webp",
-        "caption": "A low-ranking hen with feathers pulled out by flock mates",
-        "author": "VanTucky",
-        "license": "CC BY 1.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Bottom_rank_hen.JPG"
+        "src": "/images/animal-health/sheep/foot-rot-2.webp",
+        "caption": "Grazing on its knees because the feet are too painful to stand on",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:P%C3%AEtin_berbis_magnaedje_a_djnos.jpg"
+      },
+      {
+        "src": "/images/animal-health/sheep/foot-rot-3.webp",
+        "caption": "Rotten, foul-smelling tissue under the hoof wall (arrows)",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:P%C3%AEtin_berbis_droete_onglete_ritaeyeye_pourixhmint_(fritches).jpg"
       }
     ],
-    "poultry/egg-binding": [
+    "sheep/liver-fluke": [
       {
-        "src": "/images/animal-health/poultry/egg-binding-2.webp",
-        "caption": "A prolapsed oviduct pushing out of the vent",
-        "author": "Roberto J. Galindo",
+        "src": "/images/animal-health/sheep/liver-fluke-2.webp",
+        "caption": "Post-mortem: the swollen, damaged liver of a lamb that died of acute liver fluke",
+        "author": "Lucien Mahin",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Oviduct_prolapse_hen.JPG"
+        "source": "https://commons.wikimedia.org/wiki/File:Foetite_grangreneuse_foete_atnaedjes.JPG"
+      },
+      {
+        "src": "/images/animal-health/sheep/liver-fluke-3.webp",
+        "caption": "Bottle jaw (arrow): a soft swelling under the jaw, a sign of heavy fluke or worm burden",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Berbis_botaye-fritche.jpeg"
       }
     ],
-    "poultry/fowl-typhoid": [
+    "sheep/pneumonia": [
       {
-        "src": "/images/animal-health/poultry/fowl-typhoid-2.webp",
-        "caption": "Sick birds sitting dull and hunched by the drinker",
-        "author": "Erkinov SHokhbos",
+        "src": "/images/animal-health/sheep/pneumonia-2.webp",
+        "caption": "Post-mortem: dark red, solid areas in the lungs of a sheep that died of pneumonia",
+        "author": "Aslaoui Ikrame",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Pulloroz.jpg"
+        "source": "https://commons.wikimedia.org/wiki/File:Pneumonie_ovin_un_c%C3%B4t%C3%A9.jpg"
+      }
+    ],
+    "sheep/sheep-pox": [
+      {
+        "src": "/images/animal-health/sheep/sheep-pox-2.webp",
+        "caption": "Pox spots on the chin and lips of a lamb",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Noer%C3%A8s_plokes_agnea_minton.jpg"
+      },
+      {
+        "src": "/images/animal-health/sheep/sheep-pox-3.webp",
+        "caption": "Raised red spots on the bare skin inside the leg",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Noer%C3%A8s_plokes_berbis_axhele1.jpg"
+      },
+      {
+        "src": "/images/animal-health/sheep/sheep-pox-4.webp",
+        "caption": "Pox spots under the tail",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Noer%C3%A8s_plokes_berbis_cawe.jpg"
+      }
+    ],
+    "sheep/sheep-scab": [
+      {
+        "src": "/images/animal-health/sheep/sheep-scab-2.webp",
+        "caption": "Large patches of wool lost from rubbing and biting at the itch",
+        "author": "Alan R Walker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Psoroptic-mite-infestation-sheep-scab-lesotho-2.jpg"
+      },
+      {
+        "src": "/images/animal-health/sheep/sheep-scab-3.webp",
+        "caption": "Close up: tiny white mites (arrow) on raw, weeping skin",
+        "author": "Alan R Walker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Psoroptes-mites-infestation-sheep-scab-closeup-2.jpg"
+      },
+      {
+        "src": "/images/animal-health/sheep/sheep-scab-4.webp",
+        "caption": "Lice: ragged, matted fleece from constant rubbing",
+        "author": "State Government Photographer",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Sheep_infested_with_lice(GN04219).jpg"
       }
     ]
   }
