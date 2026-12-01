@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import Link from 'next/link'
 import Layout from '@/components/Layout'
 import ScrollDownButton from '@/components/ScrollDownButton'
-import { getConditions, getPublishedSpecies, toCard, URGENCY_ORDER } from '@/lib/animal-health'
+import { getConditions, getHubPhotos, getPublishedSpecies, toCard, URGENCY_ORDER } from '@/lib/animal-health'
 import HubLibrary, { type HubGroup } from './HubLibrary'
 import { LightTheme, PageHero } from './shared'
 import styles from './signs.module.css'
@@ -19,18 +19,11 @@ export const metadata: Metadata = {
   openGraph: { title: TITLE, description: DESCRIPTION, url: URL, siteName: 'Agrikima' },
 }
 
-// Healthy-animal covers shown in the hero mosaic.
-const MOSAIC = ['cattle', 'poultry', 'goats', 'pigs']
-
 export default function AnimalHealthHub() {
   const species = getPublishedSpecies()
   const all = getConditions()
   const conditionCount = all.filter((c) => c.urgency !== 'normal').length
-  const cover = (id: string) => {
-    const s = species.find((x) => x.id === id)
-    const list = all.filter((c) => c.species === id)
-    return list.find((c) => c.id === s?.coverImage) ?? list[0]
-  }
+  const covers = getHubPhotos()
   // Each animal's healthy guide first, then its conditions from emergencies down.
   const rank = (u: (typeof all)[number]['urgency']) => (u === 'normal' ? -1 : URGENCY_ORDER.indexOf(u))
   const groups: HubGroup[] = species.map((s) => ({
@@ -51,10 +44,9 @@ export default function AnimalHealthHub() {
         className={styles.hubHero}
         aside={
           <div className={styles.mosaic} aria-hidden="true">
-            {MOSAIC.map((id) => {
-              const c = cover(id)
-              return c && c.photo !== 'pending' ? <img key={id} src={c.image} alt="" loading="eager" width={480} height={480} /> : null
-            })}
+            {covers.map((p) => (
+              <img key={p.src} src={p.src} alt="" loading="eager" width={640} height={640} />
+            ))}
           </div>
         }
       >

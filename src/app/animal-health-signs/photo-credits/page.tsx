@@ -1,7 +1,7 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
 import Layout from '@/components/Layout'
-import { getConditions, getSpecies } from '@/lib/animal-health'
+import { getConditions, getHubPhotos, getSpecies, type PhotoCredit } from '@/lib/animal-health'
 import { LightTheme, PageHero, Row } from '../shared'
 import styles from '../signs.module.css'
 
@@ -11,7 +11,15 @@ export const metadata: Metadata = {
 }
 
 export default function PhotoCredits() {
-  const rows = getConditions().filter((c) => c.credit)
+  // One row per photo: hub covers, then each condition's main photo and its gallery.
+  const rows: { key: string; label: string; href: string; credit: PhotoCredit }[] = [
+    ...getHubPhotos().map((p) => ({ key: p.src, label: `Spot the Signs cover: ${p.caption}`, href: '/animal-health-signs', credit: p })),
+  ]
+  for (const c of getConditions()) {
+    const label = `${getSpecies(c.species)?.label}: ${c.name}`
+    if (c.credit) rows.push({ key: c.image, label, href: c.href, credit: c.credit })
+    c.gallery.forEach((g) => rows.push({ key: g.src, label: `${label} — ${g.caption}`, href: c.href, credit: g }))
+  }
   return (
     <Layout>
       <LightTheme />
@@ -31,31 +39,29 @@ export default function PhotoCredits() {
             <table className={styles.creditTable}>
               <thead>
                 <tr>
-                  <th>Condition</th>
+                  <th>Photo</th>
                   <th>Photo by</th>
                   <th>Licence</th>
                 </tr>
               </thead>
               <tbody>
-                {rows.map((c) => (
-                  <tr key={`${c.species}/${c.id}`}>
+                {rows.map((r) => (
+                  <tr key={r.key}>
                     <td>
-                      <Link href={c.href}>
-                        {getSpecies(c.species)?.label}: {c.name}
-                      </Link>
+                      <Link href={r.href}>{r.label}</Link>
                     </td>
                     <td>
-                      <a href={c.credit!.source} target="_blank" rel="noopener noreferrer">
-                        {c.credit!.author}
+                      <a href={r.credit.source} target="_blank" rel="noopener noreferrer">
+                        {r.credit.author}
                       </a>
                     </td>
                     <td>
-                      {c.credit!.licenseUrl ? (
-                        <a href={c.credit!.licenseUrl} target="_blank" rel="noopener noreferrer license">
-                          {c.credit!.license}
+                      {r.credit.licenseUrl ? (
+                        <a href={r.credit.licenseUrl} target="_blank" rel="noopener noreferrer license">
+                          {r.credit.license}
                         </a>
                       ) : (
-                        c.credit!.license
+                        r.credit.license
                       )}
                     </td>
                   </tr>

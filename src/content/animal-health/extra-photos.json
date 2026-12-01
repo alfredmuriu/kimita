@@ -1,0 +1,362 @@
+{
+  "hub": [
+    {
+      "species": "cattle",
+      "src": "/images/animal-health/hub/cattle.webp",
+      "caption": "Dairy heifers at the feed rail in a free-stall barn",
+      "author": "USDA",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:20110419-RD-LSC-0657_(15587141040).jpg"
+    },
+    {
+      "species": "poultry",
+      "src": "/images/animal-health/hub/poultry.webp",
+      "caption": "Broilers in a commercial broiler house",
+      "author": "Joe Valbuena (USDA)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Broiler_house.jpg"
+    },
+    {
+      "species": "goats",
+      "src": "/images/animal-health/hub/goats.webp",
+      "caption": "A Saanen dairy goat herd in the barn",
+      "author": "Efras",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Herd_of_goats_Saanen.JPG"
+    },
+    {
+      "species": "pigs",
+      "src": "/images/animal-health/hub/pigs.webp",
+      "caption": "Growing pigs in a clean pen",
+      "author": "AmyAbroad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pig_looking_up.jpg"
+    }
+  ],
+  "gallery": {
+    "poultry/healthy": [
+      {
+        "src": "/images/animal-health/poultry/healthy-2.webp",
+        "caption": "Laying hens with bright red combs, busy at the feeder",
+        "author": "Marvellousdurowaiye",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Poultry_birds.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/healthy-3.webp",
+        "caption": "Broilers spread evenly through a well-run house",
+        "author": "USDAgov",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:20130822-OC-RBN-2946_(9682285758).jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/healthy-4.webp",
+        "caption": "Chicks spread out along the feeders in a clean brooder house",
+        "author": "USDA NRCS Texas",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Baby_chickens_in_a_grower_broiler_house._(25018838441).jpg"
+      }
+    ],
+    "poultry/newcastle-disease": [
+      {
+        "src": "/images/animal-health/poultry/newcastle-disease-2.webp",
+        "caption": "Twisted neck in a bird that died of Newcastle disease",
+        "author": "Siyabulela Manuel Wase",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Newcastle_disease_in_poultry.jpeg"
+      },
+      {
+        "src": "/images/animal-health/poultry/newcastle-disease-3.webp",
+        "caption": "Prevention: one drop of vaccine in the eye protects against Newcastle disease",
+        "author": "Department of Foreign Affairs and Trade",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:AUSAID_-_MOZAMBIQUE_(10667198434).jpg"
+      }
+    ],
+    "poultry/avian-influenza": [
+      {
+        "src": "/images/animal-health/poultry/avian-influenza-2.webp",
+        "caption": "Red-purple bleeding under the skin of the legs",
+        "author": "USDA file photo",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Discolored_chicken_legs.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/avian-influenza-3.webp",
+        "caption": "Gasping with the beak open and eyes half closed",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gripe_poyes_H9N2_poyons_22dj_houmaedje_betch_%C3%A5_l%C3%A5dje_ouy_mitan_cl%C3%B4s.jpg"
+      }
+    ],
+    "poultry/gumboro": [
+      {
+        "src": "/images/animal-health/poultry/gumboro-2.webp",
+        "caption": "Ruffled, sleepy-looking bird, a common early sign",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ary-mqernes.JPG"
+      },
+      {
+        "src": "/images/animal-health/poultry/gumboro-3.webp",
+        "caption": "Post-mortem: swollen bursa with yellow jelly around it",
+        "author": "Lucien Mahin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Boursite_houz%C3%AAye_bo%C3%BBsse.JPG"
+      }
+    ],
+    "poultry/infectious-bronchitis": [
+      {
+        "src": "/images/animal-health/poultry/infectious-bronchitis-2.webp",
+        "caption": "Misshapen eggs and pale shells during an outbreak",
+        "author": "L. Mahin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Brontchite_o%C3%BBs4.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/infectious-bronchitis-3.webp",
+        "caption": "Thin, wrinkled and broken shells from an affected flock",
+        "author": "L. Mahin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Brontchite_o%C3%BBs3.jpg"
+      }
+    ],
+    "poultry/mareks-disease": [
+      {
+        "src": "/images/animal-health/poultry/mareks-disease-2.webp",
+        "caption": "One leg forward, one leg back: the classic Marek's posture",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Maladeye_Marek_pate_sitindowe_divant(edited).jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/mareks-disease-3.webp",
+        "caption": "Eye form: a normal eye (left) beside the grey, faded iris of Marek's (right)",
+        "author": "USDA Agricultural Research Service",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Ocular_Marek%27s_disease.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/mareks-disease-4.webp",
+        "caption": "Post-mortem: a thickened nerve (left) beside a normal one (right)",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Maladeye_Marek_2_niers_siyatikes.jpg"
+      }
+    ],
+    "poultry/fowl-pox": [
+      {
+        "src": "/images/animal-health/poultry/fowl-pox-2.webp",
+        "caption": "Wart-like scabs on the comb and face, with a sore eye",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ploketes_volantes_cok_parintrece_avou_djontivite.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/fowl-pox-3.webp",
+        "caption": "Scabs over the comb and face of a village hen",
+        "author": "Ton Rulkens from Mozambique",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Village_poultry_5_(4332620680).jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/fowl-pox-4.webp",
+        "caption": "Pox scabs around a chick's beak and eyes",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plokes_poyon_do_dzeu.jpg"
+      }
+    ],
+    "poultry/coccidiosis": [
+      {
+        "src": "/images/animal-health/poultry/coccidiosis-2.webp",
+        "caption": "Hunched broiler, with bloody droppings beside it",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Coccidi%C3%B4ze_sblarixhaedje_houf%C3%A8s_plomes.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/coccidiosis-3.webp",
+        "caption": "Post-mortem: caeca swollen and filled with blood",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cocsidi%C3%B4ze_boigne_boyea1.jpg"
+      }
+    ],
+    "poultry/crd": [
+      {
+        "src": "/images/animal-health/poultry/crd-2.webp",
+        "caption": "Swollen sinuses below the eye, sometimes called 'owl head'",
+        "author": "Василюк Олексій",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0_%D0%B3%D0%BE%D0%BB%D0%BE%D0%B2%D0%B0_-_%D1%81%D0%B8%D0%BC%D0%BF%D1%82%D0%BE%D0%BC_%D0%BC%D1%96%D0%BA%D0%BE%D0%BF%D0%BB%D0%B0%D0%B7%D0%BC%D0%BE%D0%B7%D1%83_%D0%BA%D1%83%D1%80%D0%B5%D0%B9.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/crd-3.webp",
+        "caption": "A dull, fluffed-up layer with mycoplasmosis",
+        "author": "Василюк Олексій",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%96%D0%BA%D0%BE%D0%BF%D0%BB%D0%B0%D0%B7%D0%BC%D0%BE%D0%B7_%D1%83_%D0%BA%D1%83%D1%80%D0%B5%D0%B9_%D0%9B%D0%BE%D0%BC%D0%B0%D0%BD_%D0%91%D1%80%D0%B0%D1%83%D0%BD.jpg"
+      }
+    ],
+    "poultry/fowl-cholera": [
+      {
+        "src": "/images/animal-health/poultry/fowl-cholera-2.webp",
+        "caption": "Swollen, damaged wattles and comb in a hen",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Colera_poyes_parintreces_cresse_gorlete_poye.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/fowl-cholera-3.webp",
+        "caption": "Green, watery droppings",
+        "author": "Lucyin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Colera_poyes_parintreces_schite.jpg"
+      }
+    ],
+    "poultry/colibacillosis": [
+      {
+        "src": "/images/animal-health/poultry/colibacillosis-2.webp",
+        "caption": "Sick broiler standing hunched by the drinker",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Colibacil%C3%B4ze_polet_pindant_d%27_l%27_aiye.JPG"
+      },
+      {
+        "src": "/images/animal-health/poultry/colibacillosis-3.webp",
+        "caption": "Post-mortem: a white film over the liver",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Colibacil%C3%B4ze_drovaedje_perifoetite_fritche.jpg"
+      }
+    ],
+    "poultry/omphalitis": [
+      {
+        "src": "/images/animal-health/poultry/omphalitis-2.webp",
+        "caption": "Prevention: chicks spread evenly in a clean, warm brooder",
+        "author": "Globalgab",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Day_Old_Pullet_(Chicks).jpg"
+      }
+    ],
+    "poultry/heat-stress": [
+      {
+        "src": "/images/animal-health/poultry/heat-stress-2.webp",
+        "caption": "Prevention: big fans pull fresh air through the poultry house",
+        "author": "Alabama Extension",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Poultry_House_Fans.jpg"
+      }
+    ],
+    "poultry/vitamin-deficiency": [
+      {
+        "src": "/images/animal-health/poultry/vitamin-deficiency-2.webp",
+        "caption": "Curled toes on the right foot from a shortage of vitamin B2 (riboflavin)",
+        "author": "L. Mahin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mancance_B2_riwerixhaedje_Dj2.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/vitamin-deficiency-3.webp",
+        "caption": "A chick resting on its hocks",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Mancance_vitamenes_poyons_11djo%C3%BBs_cost%C3%A9_lev%C3%A9_so_djerets.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/vitamin-deficiency-4.webp",
+        "caption": "Cracked, crusty feet from a shortage of biotin or pantothenic acid",
+        "author": "Lucien Mahin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Mancance_biyotene_crapes_2pates.jpg"
+      }
+    ],
+    "poultry/poor-eggshell-quality": [
+      {
+        "src": "/images/animal-health/poultry/poor-eggshell-quality-2.webp",
+        "caption": "A wrinkled shell",
+        "author": "Copyleft",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Organic_chicken_eggs.JPG"
+      },
+      {
+        "src": "/images/animal-health/poultry/poor-eggshell-quality-3.webp",
+        "caption": "A rough shell with chalky lumps",
+        "author": "Smallman12q",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Strange_brown_egg.jpg"
+      }
+    ],
+    "poultry/mites-and-lice": [
+      {
+        "src": "/images/animal-health/poultry/mites-and-lice-2.webp",
+        "caption": "Poultry red mite, greatly magnified",
+        "author": "Daktaridudu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dermanyssus_mite_of_birds.jpg"
+      }
+    ],
+    "poultry/feather-pecking": [
+      {
+        "src": "/images/animal-health/poultry/feather-pecking-2.webp",
+        "caption": "A low-ranking hen with feathers pulled out by flock mates",
+        "author": "VanTucky",
+        "license": "CC BY 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bottom_rank_hen.JPG"
+      }
+    ],
+    "poultry/egg-binding": [
+      {
+        "src": "/images/animal-health/poultry/egg-binding-2.webp",
+        "caption": "A prolapsed oviduct pushing out of the vent",
+        "author": "Roberto J. Galindo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Oviduct_prolapse_hen.JPG"
+      }
+    ],
+    "poultry/fowl-typhoid": [
+      {
+        "src": "/images/animal-health/poultry/fowl-typhoid-2.webp",
+        "caption": "Sick birds sitting dull and hunched by the drinker",
+        "author": "Erkinov SHokhbos",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pulloroz.jpg"
+      }
+    ]
+  }
+}

@@ -5,6 +5,7 @@ import Layout from '@/components/Layout'
 import { getCondition, getConditions, getRelated, getSpecies, toCard } from '@/lib/animal-health'
 import ArticleToc from '../../ArticleToc'
 import BackLink from '../../BackLink'
+import PhotoGallery from '../../PhotoGallery'
 import { ConditionCardView, ConditionImage, LightTheme, PhotoCreditLine, Row, SectionHeader } from '../../shared'
 import styles from '../../signs.module.css'
 
@@ -149,6 +150,7 @@ export default function ConditionPage({ params }: Params) {
                       )}
                     </>
                   )}
+                  {s.id === 'signs' && c.gallery.length > 0 && <PhotoGallery photos={c.gallery} name={c.name} />}
                   {s.id === 'signs' && (
                     <div className={styles.signCols}>
                       <div>
@@ -233,7 +235,7 @@ export default function ConditionPage({ params }: Params) {
                 help you recognise problems early. Always confirm with a vet or animal health
                 worker before treating.
               </p>
-              <PhotoCreditLine c={c} />
+              <PhotoCreditLine c={c} gallery={c.gallery} />
             </article>
           </div>
         </Row>

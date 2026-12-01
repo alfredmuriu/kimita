@@ -16,6 +16,13 @@ export interface PhotoCredit {
   source: string
 }
 
+/** An extra real photo: a gallery shot on a condition page, or a hub cover (extra-photos.json). */
+export interface ExtraPhoto extends PhotoCredit {
+  src: string
+  /** What the photo shows, e.g. "Twisted neck in a bird with nervous signs". */
+  caption: string
+}
+
 /** Everything a card needs — small enough to pass to client components. */
 export interface ConditionCard {
   credit?: PhotoCredit

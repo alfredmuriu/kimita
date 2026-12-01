@@ -16,13 +16,20 @@ import fish from '@/content/animal-health/generated/fish.json'
 import camels from '@/content/animal-health/generated/camels.json'
 import donkeys from '@/content/animal-health/generated/donkeys.json'
 import photoCredits from '@/content/animal-health/photo-credits.json'
+import extraPhotos from '@/content/animal-health/extra-photos.json'
 
-import { URGENCY, URGENCY_ORDER, type ConditionCard, type PhotoCredit, type Urgency } from '@/lib/animal-health-client'
+import { URGENCY, URGENCY_ORDER, type ConditionCard, type ExtraPhoto, type PhotoCredit, type Urgency } from '@/lib/animal-health-client'
 
 export { SPECIES, getSpecies, URGENCY, URGENCY_ORDER }
-export type { Species, SpeciesId, Urgency, ConditionCard, PhotoCredit }
+export type { Species, SpeciesId, Urgency, ConditionCard, ExtraPhoto, PhotoCredit }
 
 const CREDITS = photoCredits as Record<string, PhotoCredit>
+const EXTRA = extraPhotos as { hub: (ExtraPhoto & { species: string })[]; gallery: Record<string, ExtraPhoto[]> }
+
+/** Commercial-farm covers for the hub hero. */
+export function getHubPhotos() {
+  return EXTRA.hub
+}
 
 export interface ConditionDetail {
   aka: string[]
@@ -62,6 +69,8 @@ export interface Condition extends ConditionCard {
   detail: ConditionDetail
   products: ProductLink[]
   seoDescription: string
+  /** More real photos of the signs, shown in "Signs to look for". */
+  gallery: ExtraPhoto[]
 }
 
 const GENERATED: Record<string, Record<string, Generated>> = {
@@ -104,14 +113,15 @@ function build(spec: ConditionSpec): Condition | null {
           .map((p) => productLink(p.slug, p.role))
           .filter((p): p is ProductLink => p !== null),
     seoDescription: gen.seoDescription,
+    gallery: EXTRA.gallery[`${spec.species}/${spec.id}`] ?? [],
   }
 }
 
 const ALL: Condition[] = CONDITIONS.map(build).filter((c): c is Condition => c !== null)
 
 export function toCard(c: Condition): ConditionCard {
-  const { detail, products, seoDescription, ...card } = c
-  void detail; void products; void seoDescription
+  const { detail, products, seoDescription, gallery, ...card } = c
+  void detail; void products; void seoDescription; void gallery
   return card
 }
 

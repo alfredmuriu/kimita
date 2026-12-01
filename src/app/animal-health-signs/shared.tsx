@@ -3,7 +3,7 @@
 
 import Link from 'next/link'
 import type { ReactNode } from 'react'
-import type { ConditionCard } from '@/lib/animal-health-client'
+import type { ConditionCard, ExtraPhoto } from '@/lib/animal-health-client'
 import styles from './signs.module.css'
 
 
@@ -99,13 +99,29 @@ export function ConditionImage({ c, eager = false }: { c: Pick<ConditionCard, 'p
   )
 }
 
-/** Photo source link at the foot of a condition page. Author and licence are on /animal-health-signs/photo-credits. */
-export function PhotoCreditLine({ c }: { c: Pick<ConditionCard, 'credit'> }) {
-  const cr = c.credit
-  if (!cr) return null
+/**
+ * Photo source links at the foot of a condition page: "Reference" for the main photo,
+ * numbered when there are gallery photos too. Author and licence are on /animal-health-signs/photo-credits.
+ */
+export function PhotoCreditLine({ c, gallery = [] }: { c: Pick<ConditionCard, 'credit'>; gallery?: ExtraPhoto[] }) {
+  const sources = [c.credit?.source, ...gallery.map((g) => g.source)].filter((s): s is string => !!s)
+  if (sources.length === 0) return null
+  if (sources.length === 1) {
+    return (
+      <p className={styles.creditLine}>
+        <a href={sources[0]} target="_blank" rel="noopener noreferrer">Reference</a>
+      </p>
+    )
+  }
   return (
     <p className={styles.creditLine}>
-      <a href={cr.source} target="_blank" rel="noopener noreferrer">Reference</a>
+      References:{' '}
+      {sources.map((src, i) => (
+        <span key={i}>
+          {i > 0 && ' · '}
+          <a href={src} target="_blank" rel="noopener noreferrer">{i + 1}</a>
+        </span>
+      ))}
     </p>
   )
 }
