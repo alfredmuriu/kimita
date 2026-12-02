@@ -137,11 +137,23 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:On_The_Road_to_Gondar,_Ethiopia_(2401865686).jpg"
   },
+  "donkeys/hoof-problems": {
+    "author": "Gehlen et al.",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7763272/"
+  },
   "donkeys/strangles": {
     "author": "Lucyin",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:N%C3%A5ze_tchiv%C3%A5_k%27_a_les_go%C3%BBmes.jpg"
+  },
+  "donkeys/tetanus": {
+    "author": "Lucyin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%85gntea_tetanosse_cozowe_boke.jpg"
   },
   "donkeys/trypanosomiasis": {
     "author": "Alan R Walker",
