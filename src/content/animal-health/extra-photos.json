@@ -1732,6 +1732,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12570343/"
+      },
+      {
+        "src": "/images/animal-health/donkeys/colic-3.webp",
+        "caption": "Donkeys hide pain, so watch the eyes: relaxed and open (left), half-closed and tight in a donkey in pain (right)",
+        "author": "Orth et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7459673/"
       }
     ],
     "fish/low-oxygen": [
@@ -1878,6 +1886,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10536549/"
+      },
+      {
+        "src": "/images/animal-health/goats/pneumonia-3.webp",
+        "caption": "Post-mortem: dark red, solid areas in the lungs (in a sheep; goat lungs with pneumonia look the same)",
+        "author": "Aslaoui Ikrame",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pneumonie_ovin_un_c%C3%B4t%C3%A9.jpg"
       }
     ],
     "cattle/mycotoxin-poisoning": [
@@ -1964,6 +1980,191 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12300491/"
+      }
+    ],
+    "rabbits/ear-mites": [
+      {
+        "src": "/images/animal-health/rabbits/ear-mites-2.webp",
+        "caption": "Checking ears on a Kenyan rabbit farm: ear mites (Psoroptes) have left crusts inside this rabbit's ear",
+        "author": "Ogolla et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6900945/"
+      },
+      {
+        "src": "/images/animal-health/rabbits/ear-mites-3.webp",
+        "caption": "Ear canker: brown crusts building up at the base of the ear canal",
+        "author": "Ogolla et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6900945/"
+      }
+    ],
+    "camels/mastitis": [
+      {
+        "src": "/images/animal-health/camels/mastitis-2.webp",
+        "caption": "A hard, swollen udder quarter with scabs on the skin, in a camel herd with a mastitis outbreak",
+        "author": "El Tigani-Asil et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271422/"
+      },
+      {
+        "src": "/images/animal-health/camels/mastitis-3.webp",
+        "caption": "Severe (gangrenous) mastitis: the teat has turned black and dead (arrow)",
+        "author": "El Tigani-Asil et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7271422/"
+      }
+    ],
+    "rabbits/ringworm": [
+      {
+        "src": "/images/animal-health/rabbits/ringworm-2.webp",
+        "caption": "Ringworm on a rabbit's front paw: a bald, red, scaly patch with small crusts",
+        "author": "Lienhard et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10240506/"
+      },
+      {
+        "src": "/images/animal-health/rabbits/ringworm-3.webp",
+        "caption": "Ringworm spreads to people: a round, red, scaly ring on the belly of a guinea pig owner",
+        "author": "Kottferová et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9495200/"
+      }
+    ],
+    "pigs/heat-stress": [
+      {
+        "src": "/images/animal-health/pigs/heat-stress-2.webp",
+        "caption": "Pigs can't sweat: lying in a mud or water wallow is how they cool down on a hot day",
+        "author": "Rudolph.A.Furtado",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Pig_wallowing_in_water_at_Ben_Tre_village_in_Vietnam.JPG"
+      },
+      {
+        "src": "/images/animal-health/pigs/heat-stress-3.webp",
+        "caption": "Pigs piled into wet mud to cool off. On hot days give them shade, plenty of water and a wallow or sprinkler",
+        "author": "Mark Peters from Baltimore, USA",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yorkshire_pigs_at_animal_sanctuary.jpg"
+      }
+    ],
+    "cattle/internal-worms": [
+      {
+        "src": "/images/animal-health/cattle/internal-worms-2.webp",
+        "caption": "Bottle jaw: a soft swelling under the jaw. Heavy worm burdens cause it as well as liver fluke",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dewe_vatche_botaye-fritche.jpeg"
+      },
+      {
+        "src": "/images/animal-health/cattle/internal-worms-3.webp",
+        "caption": "Post-mortem: masses of thin worms in the stomach (abomasum) (in a goat; cattle carry a close relative of this worm)",
+        "author": "Gareh et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8575731/"
+      },
+      {
+        "src": "/images/animal-health/cattle/internal-worms-4.webp",
+        "caption": "A large roundworm hanging from a calf's rear after deworming (in a bison calf; cattle calves pass the same worm, Toxocara vitulorum)",
+        "author": "Ebmer et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11629203/"
+      },
+      {
+        "src": "/images/animal-health/cattle/internal-worms-5.webp",
+        "caption": "Calf roundworms (Toxocara vitulorum) collected from calves: thick, pale worms that can grow up to 30 cm long",
+        "author": "Biswas et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11579036/"
+      }
+    ],
+    "cattle/brucellosis": [
+      {
+        "src": "/images/animal-health/cattle/brucellosis-2.webp",
+        "caption": "Brucellosis in males: one hugely swollen testicle (in a ram; infected bulls show the same)",
+        "author": "Ebid et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7522958/"
+      }
+    ],
+    "camels/trypanosomiasis": [
+      {
+        "src": "/images/animal-health/camels/trypanosomiasis-2.webp",
+        "caption": "Weight loss and swelling under the belly from surra (in a horse; it is the same parasite that infects camels)",
+        "author": "Desquesnes et al.",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760267/"
+      }
+    ],
+    "cattle/retained-placenta": [
+      {
+        "src": "/images/animal-health/cattle/retained-placenta-2.webp",
+        "caption": "Afterbirth hanging from behind (in a bison, a close relative of cattle). If it is still hanging 12 to 24 hours after calving, it is retained",
+        "author": "NPS/Jim Peaco",
+        "license": "Public domain",
+        "source": "https://commons.wikimedia.org/wiki/File:Cow_bison_with_afterbirth_(d820339a-f878-4cca-9bd2-267ec410bee5).jpg"
+      }
+    ],
+    "rabbits/gut-stasis": [
+      {
+        "src": "/images/animal-health/rabbits/gut-stasis-2.webp",
+        "caption": "Learn a rabbit's pain face. Comfortable (left) and in pain (right): eyes half closed, ears pressed back along the body. Gut stasis is very painful",
+        "author": "Keating et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3436883/"
+      }
+    ],
+    "pigs/poor-sow-fertility": [
+      {
+        "src": "/images/animal-health/pigs/poor-sow-fertility-2.webp",
+        "caption": "Spotting heat: vulvas of sows not on heat (left four) and on heat (right four), which are swollen, pinker and moist",
+        "author": "Fang et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12466822/"
+      }
+    ],
+    "sheep/fly-strike": [
+      {
+        "src": "/images/animal-health/sheep/fly-strike-2.webp",
+        "caption": "A sheep's foot wound eaten away by maggots, with flies landing to lay more. Check and treat every wound quickly",
+        "author": "Simin et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10893005/"
+      }
+    ],
+    "sheep/nairobi-sheep-disease": [
+      {
+        "src": "/images/animal-health/sheep/nairobi-sheep-disease-2.webp",
+        "caption": "Brown ear ticks, which spread Nairobi sheep disease, packed inside an ear (in a calf; check inside sheep's ears the same way)",
+        "author": "Alan R Walker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Rhipicephalus-appendiculatus-calf-ear.jpg"
+      }
+    ],
+    "camels/tick-infestation": [
+      {
+        "src": "/images/animal-health/camels/tick-infestation-2.webp",
+        "caption": "Ticks clustered on the udder and between the hind legs (on a cow; check the same places on camels)",
+        "author": "Lucyin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Boschet_Hyalomma_ayinne_vea2.jpg"
       }
     ]
   }
