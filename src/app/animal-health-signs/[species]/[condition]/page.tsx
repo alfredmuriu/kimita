@@ -57,8 +57,8 @@ export default function ConditionPage({ params }: Params) {
 
   // Section list drives both the article and the "On this page" nav.
   const sections: { id: string; title: string; show: boolean }[] = [
-    { id: 'overview', title: healthy ? 'What keeps them healthy' : 'What it is', show: true },
     { id: 'signs', title: healthy ? 'Normal vs warning signs' : 'Signs to look for', show: true },
+    { id: 'overview', title: healthy ? 'What keeps them healthy' : 'What it is', show: true },
     { id: 'first-steps', title: healthy ? 'Daily routine' : 'What to do right now', show: d.firstSteps.length > 0 },
     { id: 'spread', title: healthy ? 'Common risks' : 'How it spreads', show: d.spread.length > 0 },
     { id: 'lookalikes', title: healthy ? 'Often mistaken for illness' : 'Could it be something else?', show: d.lookalikes.length > 0 },
@@ -111,9 +111,17 @@ export default function ConditionPage({ params }: Params) {
               <h1 className={styles.heroTitle}>{c.name}</h1>
               {d.aka.length > 0 && <p className={styles.heroAka}>Also called: {d.aka.join(', ')}</p>}
               <p className={styles.heroDesc}>{d.summary}</p>
-              <div className={styles.heroMedia}>
-                <ConditionImage c={c} eager />
-              </div>
+              {/* The main image and the photos of the signs share one grid, all the same size.
+                  A page with only a main image shows it large. */}
+              {c.gallery.length > 0 && c.photo !== 'pending' ? (
+                <div className={styles.heroGallery}>
+                  <PhotoGallery photos={[{ src: c.image, caption: c.name, alt: `${c.name}: ${c.look}` }, ...c.gallery]} name={c.name} />
+                </div>
+              ) : (
+                <div className={styles.heroMedia}>
+                  <ConditionImage c={c} eager />
+                </div>
+              )}
               {!healthy && (
                 <div className={styles.heroFacts}>
                   <div>
@@ -150,7 +158,6 @@ export default function ConditionPage({ params }: Params) {
                       )}
                     </>
                   )}
-                  {s.id === 'signs' && c.gallery.length > 0 && <PhotoGallery photos={c.gallery} name={c.name} />}
                   {s.id === 'signs' && (
                     <div className={styles.signCols}>
                       <div>

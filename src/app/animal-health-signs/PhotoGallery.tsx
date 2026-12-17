@@ -4,10 +4,16 @@
 // full size; arrow keys step through, Esc or a click outside closes.
 
 import { useCallback, useEffect, useState } from 'react'
-import type { ExtraPhoto } from '@/lib/animal-health-client'
 import styles from './signs.module.css'
 
-export default function PhotoGallery({ photos, name }: { photos: ExtraPhoto[]; name: string }) {
+interface GalleryPhoto {
+  src: string
+  caption: string
+  /** Defaults to "<name>: <caption>". */
+  alt?: string
+}
+
+export default function PhotoGallery({ photos, name }: { photos: GalleryPhoto[]; name: string }) {
   const [open, setOpen] = useState<number | null>(null)
   const close = useCallback(() => setOpen(null), [])
   const step = useCallback((d: number) => setOpen((i) => (i === null ? i : (i + d + photos.length) % photos.length)), [photos.length])
@@ -36,7 +42,7 @@ export default function PhotoGallery({ photos, name }: { photos: ExtraPhoto[]; n
         {photos.map((p, i) => (
           <figure key={p.src} className={styles.galleryItem}>
             <button type="button" onClick={() => setOpen(i)} aria-label={`Enlarge: ${p.caption}`}>
-              <img src={p.src} alt={`${name}: ${p.caption}`} loading="lazy" width={960} height={720} />
+              <img src={p.src} alt={p.alt ?? `${name}: ${p.caption}`} loading={i === 0 ? 'eager' : 'lazy'} width={960} height={720} />
             </button>
             <figcaption>{p.caption}</figcaption>
           </figure>
@@ -46,7 +52,7 @@ export default function PhotoGallery({ photos, name }: { photos: ExtraPhoto[]; n
       {current && (
         <div className={styles.lightbox} role="dialog" aria-modal="true" aria-label={current.caption} onClick={close}>
           <figure onClick={(e) => e.stopPropagation()}>
-            <img src={current.src} alt={`${name}: ${current.caption}`} />
+            <img src={current.src} alt={current.alt ?? `${name}: ${current.caption}`} />
             <figcaption>
               {current.caption}
               <span>
