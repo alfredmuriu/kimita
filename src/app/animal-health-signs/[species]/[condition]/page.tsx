@@ -115,7 +115,7 @@ export default function ConditionPage({ params }: Params) {
                   A page with only a main image shows it large. */}
               {c.gallery.length > 0 && c.photo !== 'pending' ? (
                 <div className={styles.heroGallery}>
-                  <PhotoGallery photos={[{ src: c.image, caption: c.name, alt: `${c.name}: ${c.look}` }, ...c.gallery]} name={c.name} />
+                  <PhotoGallery photos={[{ src: c.image, caption: c.credit?.caption ?? c.name, alt: `${c.name}: ${c.credit?.caption ?? c.look}` }, ...c.gallery]} name={c.name} />
                 </div>
               ) : (
                 <div className={styles.heroMedia}>

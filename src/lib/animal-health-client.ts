@@ -14,6 +14,8 @@ export interface PhotoCredit {
   licenseUrl?: string
   /** Page the photo came from, e.g. its Wikimedia Commons file page. */
   source: string
+  /** What a main photo shows, when it needs saying (e.g. the photo is of another animal). */
+  caption?: string
 }
 
 /** An extra real photo: a gallery shot on a condition page, or a hub cover (extra-photos.json). */
@@ -21,6 +23,8 @@ export interface ExtraPhoto extends PhotoCredit {
   src: string
   /** What the photo shows, e.g. "Twisted neck in a bird with nervous signs". */
   caption: string
+  /** Which end of a tall photo to keep when the grid crops it; the centre by default. */
+  position?: 'top' | 'bottom'
 }
 
 /** Everything a card needs — small enough to pass to client components. */

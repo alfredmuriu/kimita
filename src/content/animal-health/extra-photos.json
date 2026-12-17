@@ -38,13 +38,6 @@
   "gallery": {
     "camels/skin-necrosis": [
       {
-        "src": "/images/animal-health/camels/skin-necrosis-2.webp",
-        "caption": "Vets at Archer's Post, Samburu, holding a camel down to clean and treat an abscess",
-        "author": "U.S. Army photo by Staff Sgt. Josiah Jenkins",
-        "license": "Public domain",
-        "source": "https://commons.wikimedia.org/wiki/File:US,_Kenya_veterinarians_treat_local_animals_during_Justified_Accord_(8882982).jpg"
-      },
-      {
         "src": "/images/animal-health/camels/skin-necrosis-3.webp",
         "caption": "An open, weeping skin sore on the hind leg of a young camel",
         "author": "Raziq et al. (photo: Abdul Raziq)",
@@ -59,6 +52,15 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186769/"
+      },
+      {
+        "src": "/images/animal-health/camels/skin-necrosis-5.webp",
+        "caption": "An infected wound on the lower leg of a camel. Clean and treat wounds early so they do not turn into this",
+        "author": "El-Shafaey et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13272119/",
+        "position": "bottom"
       }
     ],
     "cattle/east-coast-fever": [
@@ -396,12 +398,12 @@
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7552282/"
       },
       {
-        "src": "/images/animal-health/donkeys/harness-wounds-4.webp",
-        "caption": "A cart donkey in Meru: the rope and wood harness has made the skin of the neck thick and rough",
-        "author": "Mellish et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12451387/"
+        "src": "/images/animal-health/donkeys/harness-wounds-5.webp",
+        "caption": "Prevention: a well-fitted harness with wide, soft padding on the chest band and back",
+        "author": "normanack",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://www.flickr.com/photos/29278394@N00/416002555"
       }
     ],
     "donkeys/hoof-problems": [
@@ -420,6 +422,14 @@
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4068110/"
+      },
+      {
+        "src": "/images/animal-health/donkeys/hoof-problems-4.webp",
+        "caption": "Prevention: have hooves cleaned often and trimmed every 6 to 10 weeks (a horse's foot being trimmed, with a donkey waiting)",
+        "author": "Red Moon Sanctuary",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://www.flickr.com/photos/71646105@N03/8665468068"
       }
     ],
     "donkeys/strangles": [
@@ -501,14 +511,6 @@
     ],
     "goats/mange": [
       {
-        "src": "/images/animal-health/goats/mange-2.webp",
-        "caption": "Mange on the head: thick, wrinkled, crusty skin with hair loss",
-        "author": "Alan R Walker",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Sarcoptic-mange-head-of-goat-2.jpg"
-      },
-      {
         "src": "/images/animal-health/goats/mange-3.webp",
         "caption": "Severe mange: the ear and face are covered in thick grey crusts",
         "author": "LASTUTI et al.",
@@ -523,6 +525,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10931007/"
+      },
+      {
+        "src": "/images/animal-health/goats/mange-5.webp",
+        "caption": "The mange mite, seen under a microscope. It is too small to see on the goat",
+        "author": "Alan R Walker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=19034296"
       }
     ],
     "goats/mastitis": [
@@ -636,6 +646,22 @@
         "author": "R. L. Wood",
         "license": "Public domain",
         "source": "https://commons.wikimedia.org/wiki/File:Diseases_of_Swine_31-2.png"
+      },
+      {
+        "src": "/images/animal-health/pigs/erysipelas-3.webp",
+        "caption": "Swollen joints in a pig found dead: long-standing erysipelas is one cause of joints like these",
+        "author": "grosse Beilage et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13122973/"
+      },
+      {
+        "src": "/images/animal-health/pigs/erysipelas-4.webp",
+        "caption": "Swollen front knee and thin body in a growing pig. Pigs that survive erysipelas can be left lame like this",
+        "author": "grosse Beilage et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13122973/"
       }
     ],
     "pigs/foot-and-mouth-disease": [
@@ -678,6 +704,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9315933/"
+      },
+      {
+        "src": "/images/animal-health/pigs/internal-worms-4.webp",
+        "caption": "A large pig roundworm held in a gloved hand, to show its length",
+        "author": "VlaminckJ",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=45289660"
       }
     ],
     "poultry/avian-influenza": [
@@ -733,14 +767,6 @@
     ],
     "poultry/colibacillosis": [
       {
-        "src": "/images/animal-health/poultry/colibacillosis-2.webp",
-        "caption": "Sick broiler standing hunched by the drinker",
-        "author": "Lucyin",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Colibacil%C3%B4ze_polet_pindant_d%27_l%27_aiye.JPG"
-      },
-      {
         "src": "/images/animal-health/poultry/colibacillosis-3.webp",
         "caption": "Post-mortem: a white film over the liver",
         "author": "Lucyin",
@@ -755,6 +781,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486767/"
+      },
+      {
+        "src": "/images/animal-health/poultry/colibacillosis-5.webp",
+        "caption": "Post-mortem: a thick yellow-white layer stuck over the liver",
+        "author": "Usman et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10215705/"
       }
     ],
     "poultry/crd": [
@@ -863,14 +897,6 @@
     ],
     "poultry/fowl-typhoid": [
       {
-        "src": "/images/animal-health/poultry/fowl-typhoid-2.webp",
-        "caption": "Sick birds sitting dull and hunched by the drinker",
-        "author": "Erkinov SHokhbos",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Pulloroz.jpg"
-      },
-      {
         "src": "/images/animal-health/poultry/fowl-typhoid-3.webp",
         "caption": "Post-mortem: a swollen, dark, bronze-tinged liver",
         "author": "Saleem et al.",
@@ -885,6 +911,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9298092/"
+      },
+      {
+        "src": "/images/animal-health/poultry/fowl-typhoid-5.webp",
+        "caption": "A dull, poorly grown chick infected with Salmonella",
+        "author": "Li et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9686846/"
       }
     ],
     "poultry/gumboro": [
@@ -983,14 +1017,6 @@
     ],
     "poultry/mareks-disease": [
       {
-        "src": "/images/animal-health/poultry/mareks-disease-2.webp",
-        "caption": "One leg forward, one leg back: the classic Marek's posture",
-        "author": "Lucyin",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Maladeye_Marek_pate_sitindowe_divant(edited).jpg"
-      },
-      {
         "src": "/images/animal-health/poultry/mareks-disease-3.webp",
         "caption": "Eye form: a normal eye (left) beside the grey, faded iris of Marek's (right)",
         "author": "USDA Agricultural Research Service",
@@ -1004,6 +1030,14 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
         "source": "https://commons.wikimedia.org/wiki/File:Maladeye_Marek_2_niers_siyatikes.jpg"
+      },
+      {
+        "src": "/images/animal-health/poultry/mareks-disease-5.webp",
+        "caption": "A bird that cannot stand: legs stretched apart and the neck twisted to one side",
+        "author": "Birhan et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9997020/"
       }
     ],
     "poultry/mites-and-lice": [
@@ -1338,14 +1372,6 @@
     ],
     "cattle/cbpp": [
       {
-        "src": "/images/animal-health/cattle/cbpp-2.webp",
-        "caption": "Post-mortem: a lung wrapped in a thick yellow layer of fibrin",
-        "author": "Di Provvido et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5754378/"
-      },
-      {
         "src": "/images/animal-health/cattle/cbpp-3.webp",
         "caption": "Post-mortem: cut lung with the marbled, patchwork look of CBPP",
         "author": "Di Provvido et al.",
@@ -1360,6 +1386,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9550474/"
+      },
+      {
+        "src": "/images/animal-health/cattle/cbpp-5.webp",
+        "caption": "Post-mortem: a pool of red-yellow fluid inside the chest (in a goat with CCPP, the goat form)",
+        "author": "Teshome et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6513795/"
       }
     ],
     "cattle/blackleg": [
@@ -1432,12 +1466,12 @@
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13307888/"
       },
       {
-        "src": "/images/animal-health/cattle/calf-pneumonia-4.webp",
-        "caption": "Thick discharge from the nose",
-        "author": "Boyle et al.",
+        "src": "/images/animal-health/cattle/calf-pneumonia-5.webp",
+        "caption": "A dull calf lying down, breathing through its mouth with watery eyes (arrows) (a buffalo calf; cattle calves show the same)",
+        "author": "Hussein et al.",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8085530/"
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6276192/"
       }
     ],
     "goats/pregnancy-toxaemia": [
@@ -1456,6 +1490,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13013251/"
+      },
+      {
+        "src": "/images/animal-health/goats/pregnancy-toxaemia-4.webp",
+        "caption": "For comparison: a heavily pregnant goat resting in Ghana. A healthy doe gets up when called; one with this disease will not or cannot",
+        "author": "ZELIA ALHASSAN",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=129999025"
       }
     ],
     "poultry/mycotoxicosis": [
@@ -1468,20 +1510,20 @@
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834326/"
       },
       {
-        "src": "/images/animal-health/poultry/mycotoxicosis-3.webp",
-        "caption": "A broiler too weak to stand after eating aflatoxin-contaminated feed",
-        "author": "Hamouda et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834326/"
-      },
-      {
         "src": "/images/animal-health/poultry/mycotoxicosis-4.webp",
         "caption": "Clean maize (top) next to grain damaged by mould. Mouldy grain poisons birds",
         "author": "Mesterhazy et al.",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8954121/"
+      },
+      {
+        "src": "/images/animal-health/poultry/mycotoxicosis-5.webp",
+        "caption": "Post-mortem: a pale, swollen liver with bleeding in a broiler fed aflatoxin",
+        "author": "Prakoso et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6188729/"
       }
     ],
     "poultry/infectious-coryza": [
@@ -1494,20 +1536,20 @@
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4777797/"
       },
       {
-        "src": "/images/animal-health/poultry/infectious-coryza-3.webp",
-        "caption": "Badly swollen face and closed eye in an adult bird",
-        "author": "Muhammad et al.",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4777797/"
-      },
-      {
         "src": "/images/animal-health/poultry/infectious-coryza-4.webp",
         "caption": "Post-mortem: heads opened to show the sinuses, with thick yellow pus inside (arrows)",
         "author": "Guo et al.",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9506203/"
+      },
+      {
+        "src": "/images/animal-health/poultry/infectious-coryza-5.webp",
+        "caption": "Two infected birds: half-closed eyes, swelling around the eye and a wet nose",
+        "author": "Wen et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12971451/"
       }
     ],
     "pigs/african-swine-fever": [
@@ -1580,8 +1622,8 @@
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9983863/"
       },
       {
-        "src": "/images/animal-health/pigs/cysticercosis-4.webp",
-        "caption": "At slaughter: a tongue packed with cysts",
+        "src": "/images/animal-health/pigs/cysticercosis-5.webp",
+        "caption": "At slaughter: cheek muscle full of small, clear cysts (\"measly pork\"). Do not eat or sell this meat",
         "author": "Minani et al.",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -1612,6 +1654,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9913336/"
+      },
+      {
+        "src": "/images/animal-health/pigs/swine-dysentery-5.webp",
+        "caption": "Watery, bloody diarrhoea on the pen floor, the key sign",
+        "author": "Rubin et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3584117/"
       }
     ],
     "goats/enterotoxaemia": [
@@ -1668,12 +1718,19 @@
     ],
     "rabbits/sore-hocks": [
       {
-        "src": "/images/animal-health/rabbits/sore-hocks-2.webp",
-        "caption": "An early sore hock: a small bald, pink patch under the heel",
-        "author": "Sakcamduang et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12767454/"
+        "src": "/images/animal-health/rabbits/sore-hocks-3.webp",
+        "caption": "Swollen foot with deep, scabbed sores (in a guinea pig; bad sore hocks in rabbits look much the same)",
+        "author": "Joel Mills",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=2384054"
+      },
+      {
+        "src": "/images/animal-health/rabbits/sore-hocks-4.webp",
+        "caption": "Prevention: a soft, dry floor such as grass, straw or a resting board, not bare wire all day",
+        "author": "USDAgov",
+        "license": "Public domain",
+        "source": "https://www.flickr.com/photos/41284017@N08/5708433283"
       }
     ],
     "rabbits/snuffles": [
@@ -1746,12 +1803,12 @@
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8530089/"
       },
       {
-        "src": "/images/animal-health/cattle/pinkeye-4.webp",
-        "caption": "A red, cloudy eye with pus in the corner (in a goat; cattle eyes look the same)",
-        "author": "Rizzo et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13294318/"
+        "src": "/images/animal-health/cattle/pinkeye-5.webp",
+        "caption": "Face flies feeding around the eyes. Flies carry pinkeye from one animal to the next",
+        "author": "The NYSIPM Image Gallery",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://www.flickr.com/photos/99758165@N06/14915627143"
       }
     ],
     "cattle/trypanosomiasis": [
@@ -1782,14 +1839,6 @@
     ],
     "cattle/anaplasmosis": [
       {
-        "src": "/images/animal-health/cattle/anaplasmosis-2.webp",
-        "caption": "Yellow (jaundiced) whites of the eye in a cow with anaplasmosis",
-        "author": "Kapo et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11907817/"
-      },
-      {
         "src": "/images/animal-health/cattle/anaplasmosis-3.webp",
         "caption": "Post-mortem: yellow, jaundiced fat under the skin (in a sheep with the sheep form of anaplasmosis)",
         "author": "Kapo et al.",
@@ -1804,6 +1853,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7566250/"
+      },
+      {
+        "src": "/images/animal-health/cattle/anaplasmosis-5.webp",
+        "caption": "A cow covered in blue ticks, which spread anaplasmosis. The small pale dots are all ticks",
+        "author": "division, CSIRO",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=35474788"
       }
     ],
     "cattle/babesiosis": [
@@ -1824,12 +1881,12 @@
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5234049/"
       },
       {
-        "src": "/images/animal-health/cattle/babesiosis-4.webp",
-        "caption": "Red-brown urine, the sign that gives redwater its name (this cow was short of phosphorus, which looks the same)",
-        "author": "Abramowicz et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12784716/"
+        "src": "/images/animal-health/cattle/babesiosis-5.webp",
+        "caption": "Blue ticks, the kind that spread redwater, seen close up: female (left) and smaller male (right)",
+        "author": "Alan R Walker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=19034265"
       }
     ],
     "cattle/anthrax": [
@@ -1868,20 +1925,20 @@
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12300491/"
       },
       {
-        "src": "/images/animal-health/cattle/bloat-3.webp",
-        "caption": "A bloated calf: the left side swells up high behind the ribs",
-        "author": "Kaba et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6131847/"
-      },
-      {
         "src": "/images/animal-health/cattle/bloat-4.webp",
         "caption": "After vet treatment: an opening made into the rumen to let gas out of a calf that kept bloating",
         "author": "Kaba et al.",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6131847/"
+      },
+      {
+        "src": "/images/animal-health/cattle/bloat-5.webp",
+        "caption": "Belly swollen on both sides, seen from behind (in a buffalo with long-lasting indigestion)",
+        "author": "Barbosa et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10140838/"
       }
     ],
     "cattle/mineral-deficiency": [
@@ -2016,14 +2073,6 @@
     ],
     "goats/brucellosis": [
       {
-        "src": "/images/animal-health/goats/brucellosis-2.webp",
-        "caption": "Brucellosis in males: one hugely swollen testicle (in a ram; bucks show the same)",
-        "author": "Ebid et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7522958/"
-      },
-      {
         "src": "/images/animal-health/goats/brucellosis-3.webp",
         "caption": "An aborted foetus, the main sign of brucellosis in females (a lamb; aborted kids look the same)",
         "author": "Ebid et al.",
@@ -2038,6 +2087,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7817172/"
+      },
+      {
+        "src": "/images/animal-health/goats/brucellosis-5.webp",
+        "caption": "A swollen, fluid-filled knee (arrow), seen in long-standing brucellosis (in cattle; goats can show it too)",
+        "author": "Fero et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7058276/"
       }
     ],
     "poultry/leg-weakness": [
@@ -2082,6 +2139,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13194372/"
+      },
+      {
+        "src": "/images/animal-health/poultry/bumblefoot-4.webp",
+        "caption": "A live hen with a badly swollen foot: the hard lump under the pad is the bumble",
+        "author": "hardworkinghippy : La Ferme de Sourrou",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://www.flickr.com/photos/25918339@N00/2314487101"
       }
     ],
     "poultry/necrotic-enteritis": [
@@ -2112,20 +2177,28 @@
     ],
     "poultry/fatty-liver": [
       {
-        "src": "/images/animal-health/poultry/fatty-liver-2.webp",
-        "caption": "Post-mortem: pale, swollen livers with blood clots from hens with fatty liver",
+        "src": "/images/animal-health/poultry/fatty-liver-5.webp",
+        "caption": "Post-mortem: a laying hen's liver that has turned pale and yellow",
         "author": "Anene et al.",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10090132/"
       },
       {
-        "src": "/images/animal-health/poultry/fatty-liver-3.webp",
-        "caption": "Post-mortem: an enlarged, pale yellow liver (arrows), here in a broiler fed mould toxin; fatty livers look like this",
-        "author": "Hamouda et al.",
+        "src": "/images/animal-health/poultry/fatty-liver-6.webp",
+        "caption": "Post-mortem: dark patches on a laying hen's liver",
+        "author": "Anene et al.",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11834326/"
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10090132/"
+      },
+      {
+        "src": "/images/animal-health/poultry/fatty-liver-4.webp",
+        "caption": "Post-mortem: broiler livers from healthy (A) to covered in bleeding (F). In fatty liver disease the liver bleeds in the same way",
+        "author": "Yavaş et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12053510/"
       }
     ],
     "poultry/ascites": [
@@ -2146,12 +2219,12 @@
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9817706/"
       },
       {
-        "src": "/images/animal-health/poultry/ascites-4.webp",
-        "caption": "Post-mortem: a bubble of yellow fluid around the liver and heart",
-        "author": "Martínez et al.",
+        "src": "/images/animal-health/poultry/ascites-5.webp",
+        "caption": "Dead broilers with swollen bellies (these had a viral liver disease; birds with ascites also have a swollen, tight belly)",
+        "author": "Ishag et al.",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8300354/"
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9032256/"
       }
     ],
     "pigs/tail-biting": [
@@ -2195,17 +2268,17 @@
         "author": "w:zh:User:Dingar",
         "license": "Public domain",
         "source": "https://commons.wikimedia.org/wiki/File:Lactation_Sow.JPG"
+      },
+      {
+        "src": "/images/animal-health/pigs/mma-4.webp",
+        "caption": "Sores on the teats. They hurt, so the sow stops letting piglets suck, and germs get in",
+        "author": "Reiner et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7682114/"
       }
     ],
     "pigs/mycotoxicosis": [
-      {
-        "src": "/images/animal-health/pigs/mycotoxicosis-2.webp",
-        "caption": "A two-day-old piglet with a swollen, red vulva, a sign of zearalenone in the sow's feed",
-        "author": "Hennig-Pauka et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6134784/"
-      },
       {
         "src": "/images/animal-health/pigs/mycotoxicosis-3.webp",
         "caption": "Rectal prolapse in a pig poisoned by Fusarium toxins in mouldy feed",
@@ -2221,6 +2294,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11851622/"
+      },
+      {
+        "src": "/images/animal-health/pigs/mycotoxicosis-5.webp",
+        "caption": "At slaughter: kidneys from pigs with mould poisoning. The worse the damage, the larger and paler the kidney",
+        "author": "Stoev",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10974958/"
       }
     ],
     "rabbits/coccidiosis": [
@@ -2247,16 +2328,23 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9623944/"
+      },
+      {
+        "src": "/images/animal-health/rabbits/coccidiosis-5.webp",
+        "caption": "Diarrhoea soiling the back legs and tail of a rabbit with coccidiosis (arrow)",
+        "author": "Metwally et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9686865/"
       }
     ],
     "rabbits/mastitis": [
       {
-        "src": "/images/animal-health/rabbits/mastitis-2.webp",
-        "caption": "A swollen, abscessed mammary gland",
-        "author": "Suriyakhun et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11283597/"
+        "src": "/images/animal-health/rabbits/mastitis-3.webp",
+        "caption": "Check the kits too. Cold, thin or restless kits may mean the doe has stopped feeding them (wild rabbit kits in a nest)",
+        "author": "Stephen Rahn",
+        "license": "CC0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=66924890"
       }
     ],
     "camels/camel-pox": [
@@ -2339,14 +2427,6 @@
     ],
     "donkeys/internal-worms": [
       {
-        "src": "/images/animal-health/donkeys/internal-worms-2.webp",
-        "caption": "A wormy youngster: thin, pot-bellied, with a rough, dull coat (a foal; young donkeys look the same)",
-        "author": "Harvey et al. (photo: A. M. Harvey)",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9736110/"
-      },
-      {
         "src": "/images/animal-health/donkeys/internal-worms-3.webp",
         "caption": "A large roundworm passed in the dung after deworming",
         "author": "Harvey et al. (photo: A. M. Harvey)",
@@ -2361,17 +2441,17 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3447134/"
+      },
+      {
+        "src": "/images/animal-health/donkeys/internal-worms-5.webp",
+        "caption": "Post-mortem: a cluster of flat tapeworms fixed to the gut wall (in a horse; donkeys get the same worms)",
+        "author": "Tomczuk et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4031382/"
       }
     ],
     "donkeys/colic": [
-      {
-        "src": "/images/animal-health/donkeys/colic-2.webp",
-        "caption": "Colic pain: lying flat, ears back, being treated with a stomach tube (in a horse)",
-        "author": "Mota-Rojas et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12570343/"
-      },
       {
         "src": "/images/animal-health/donkeys/colic-3.webp",
         "caption": "Donkeys hide pain, so watch the eyes: relaxed and open (left), half-closed and tight in a donkey in pain (right)",
@@ -2387,6 +2467,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9736110/"
+      },
+      {
+        "src": "/images/animal-health/donkeys/colic-5.webp",
+        "caption": "For comparison: healthy horses enjoying a dust roll. They soon stand up and shake. With colic the rolling goes on, with sweating and looking at the belly",
+        "author": "RobbieIanMorrison",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=149892072"
       }
     ],
     "fish/low-oxygen": [
@@ -2533,7 +2621,8 @@
         "author": "Lucyin",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source": "https://commons.wikimedia.org/wiki/File:%C3%85gntea_tetanosse.jpg"
+        "source": "https://commons.wikimedia.org/wiki/File:%C3%85gntea_tetanosse.jpg",
+        "position": "top"
       },
       {
         "src": "/images/animal-health/donkeys/tetanus-3.webp",
@@ -2636,17 +2725,17 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11731165/"
+      },
+      {
+        "src": "/images/animal-health/goats/pneumonia-5.webp",
+        "caption": "Post-mortem: the dark red, solid front of the lungs in a goat kid that died of pneumonia",
+        "author": "Kacar et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6138188/"
       }
     ],
     "cattle/mycotoxin-poisoning": [
-      {
-        "src": "/images/animal-health/cattle/mycotoxin-poisoning-2.webp",
-        "caption": "A clean maize cob (left) beside one rotted by Fusarium mould (right). Never feed mouldy grain",
-        "author": "Ayesiga et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11252232/"
-      },
       {
         "src": "/images/animal-health/cattle/mycotoxin-poisoning-3.webp",
         "caption": "A maize cob with Fusarium ear rot, a common source of mycotoxins",
@@ -2662,17 +2751,16 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8954121/"
+      },
+      {
+        "src": "/images/animal-health/cattle/mycotoxin-poisoning-5.webp",
+        "caption": "White mould growing between the grains of a maize cob. Peel back the husks and check before feeding",
+        "author": "Plant pests and diseases",
+        "license": "CC0",
+        "source": "https://www.flickr.com/photos/62295966@N07/5791763630"
       }
     ],
     "pigs/mange": [
-      {
-        "src": "/images/animal-health/pigs/mange-2.webp",
-        "caption": "Sarcoptic mange: hair loss and thick, crusted skin on the head (in a wild boar)",
-        "author": "Valldeperes et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8451136/"
-      },
       {
         "src": "/images/animal-health/pigs/mange-3.webp",
         "caption": "Hair loss and thick, crusted skin over the body (in a wild boar)",
@@ -2680,6 +2768,22 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10143256/"
+      },
+      {
+        "src": "/images/animal-health/pigs/mange-4.webp",
+        "caption": "The mange mite, seen under a microscope. It is too small to see on the pig",
+        "author": "Alan R Walker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=19034296"
+      },
+      {
+        "src": "/images/animal-health/pigs/mange-5.webp",
+        "caption": "Not mange: a dark, crusted ear tip is ear necrosis. Mange starts inside the ears and itches badly",
+        "author": "Malik et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10543831/"
       }
     ],
     "poultry/internal-worms": [
@@ -2690,6 +2794,21 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13329835/"
+      },
+      {
+        "src": "/images/animal-health/poultry/internal-worms-3.webp",
+        "caption": "A tangle of large roundworms from a chicken",
+        "author": "Juan Cruzado Cortés",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://www.inaturalist.org/photos/2713257"
+      },
+      {
+        "src": "/images/animal-health/poultry/internal-worms-4.webp",
+        "caption": "One large roundworm beside an inch ruler, with droppings stuck to it. You may see worms like this in the dung",
+        "author": "Mirko Schoenitz",
+        "license": "CC0",
+        "source": "https://www.inaturalist.org/photos/7987500"
       }
     ],
     "sheep/pregnancy-toxaemia": [
@@ -2708,6 +2827,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10763682/"
+      },
+      {
+        "src": "/images/animal-health/sheep/pregnancy-toxaemia-4.webp",
+        "caption": "Prevention: feed ewes extra in the last six weeks and watch for any that stay away from the feed",
+        "author": "Simmy's Photography",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://www.flickr.com/photos/29685744@N05/7421737824"
       }
     ],
     "sheep/rift-valley-fever": [
@@ -2728,12 +2855,12 @@
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4885100/"
       },
       {
-        "src": "/images/animal-health/sheep/rift-valley-fever-4.webp",
-        "caption": "An aborted lamb. Many ewes aborting at once is the main warning sign (this one had another cause)",
-        "author": "Ebid et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7522958/"
+        "src": "/images/animal-health/sheep/rift-valley-fever-5.webp",
+        "caption": "An Aedes mosquito biting. Mosquitoes spread Rift Valley fever, mostly after heavy rain and floods",
+        "author": "John Ragai from Petaling Jaya, Malaysia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=94549703"
       }
     ],
     "cattle/rift-valley-fever": [
@@ -2754,12 +2881,12 @@
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4885100/"
       },
       {
-        "src": "/images/animal-health/cattle/rift-valley-fever-4.webp",
-        "caption": "An aborted calf. Many abortions at the same time are the main warning sign (this one was caused by brucellosis)",
-        "author": "Ntivuguruzwa et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9297783/"
+        "src": "/images/animal-health/cattle/rift-valley-fever-5.webp",
+        "caption": "An Aedes mosquito biting. Mosquitoes spread Rift Valley fever, mostly after heavy rain and floods",
+        "author": "John Ragai from Petaling Jaya, Malaysia",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=94549703"
       }
     ],
     "goats/bloat": [
@@ -2772,12 +2899,21 @@
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12300491/"
       },
       {
-        "src": "/images/animal-health/goats/bloat-3.webp",
-        "caption": "Swollen belly, highest on the left side (in a calf; goats look the same)",
-        "author": "Kaba et al.",
+        "src": "/images/animal-health/goats/bloat-4.webp",
+        "caption": "A swollen belly seen from behind (in a buffalo). Look at your goat from behind like this to see which side is swollen",
+        "author": "Barbosa et al.",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6131847/"
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10140838/",
+        "position": "top"
+      },
+      {
+        "src": "/images/animal-health/goats/bloat-5.webp",
+        "caption": "Know the difference: this pregnant goat is wide and low on both sides. Bloat swells high on the left side, behind the ribs",
+        "author": "Deishini Mariam",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=167760540"
       }
     ],
     "rabbits/ear-mites": [
@@ -2790,12 +2926,20 @@
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6900945/"
       },
       {
-        "src": "/images/animal-health/rabbits/ear-mites-3.webp",
-        "caption": "Ear canker: brown crusts building up at the base of the ear canal",
-        "author": "Ogolla et al.",
+        "src": "/images/animal-health/rabbits/ear-mites-4.webp",
+        "caption": "Thick crusts in the ear before treatment (left) and the crusts coming away four days after (right)",
+        "author": "Sharaf et al.",
         "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6900945/"
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10567865/"
+      },
+      {
+        "src": "/images/animal-health/rabbits/ear-mites-5.webp",
+        "caption": "The ear mite (Psoroptes) seen under a microscope",
+        "author": "Adrianh Martínez Orozco",
+        "license": "CC BY 4.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by/4.0/",
+        "source": "https://www.inaturalist.org/photos/12273818"
       }
     ],
     "camels/mastitis": [
@@ -2826,14 +2970,6 @@
     ],
     "rabbits/ringworm": [
       {
-        "src": "/images/animal-health/rabbits/ringworm-2.webp",
-        "caption": "Ringworm on a rabbit's front paw: a bald, red, scaly patch with small crusts",
-        "author": "Lienhard et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10240506/"
-      },
-      {
         "src": "/images/animal-health/rabbits/ringworm-3.webp",
         "caption": "Ringworm spreads to people: a round, red, scaly ring on the belly of a guinea pig owner",
         "author": "Kottferová et al.",
@@ -2844,6 +2980,14 @@
       {
         "src": "/images/animal-health/rabbits/ringworm-4.webp",
         "caption": "Bald red skin with crusty sores",
+        "author": "Umitzhanov et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13695705/"
+      },
+      {
+        "src": "/images/animal-health/rabbits/ringworm-5.webp",
+        "caption": "Sores drying up and healing after vaccination, on skin that was clipped to show them",
         "author": "Umitzhanov et al.",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
@@ -2877,14 +3021,6 @@
       }
     ],
     "cattle/internal-worms": [
-      {
-        "src": "/images/animal-health/cattle/internal-worms-2.webp",
-        "caption": "Bottle jaw: a soft swelling under the jaw. Heavy worm burdens cause it as well as liver fluke",
-        "author": "Lucyin",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Dewe_vatche_botaye-fritche.jpeg"
-      },
       {
         "src": "/images/animal-health/cattle/internal-worms-3.webp",
         "caption": "Post-mortem: masses of thin worms in the stomach (abomasum) (in a goat; cattle carry a close relative of this worm)",
@@ -2946,20 +3082,28 @@
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760267/"
       },
       {
-        "src": "/images/animal-health/camels/trypanosomiasis-3.webp",
-        "caption": "Surra in a horse: thin, weak and head low. Camels waste away the same way",
-        "author": "Shoraba et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343626/"
-      },
-      {
         "src": "/images/animal-health/camels/trypanosomiasis-4.webp",
         "caption": "Another horse wasting from trypanosomes: the bones show although it is fed",
         "author": "Shoraba et al.",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11343626/"
+      },
+      {
+        "src": "/images/animal-health/camels/trypanosomiasis-5.webp",
+        "caption": "A horsefly. Horseflies and other biting flies carry surra from sick camels to healthy ones",
+        "author": "Bruce Marlin",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=654578"
+      },
+      {
+        "src": "/images/animal-health/camels/trypanosomiasis-6.webp",
+        "caption": "For comparison: healthy camels with firm, upright humps in North Horr, Kenya. With surra the hump shrinks and the ribs show",
+        "author": "Jens Klinzing",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=23255353"
       }
     ],
     "cattle/retained-placenta": [
@@ -2977,6 +3121,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9297783/"
+      },
+      {
+        "src": "/images/animal-health/cattle/retained-placenta-4.webp",
+        "caption": "Afterbirth hanging from a cow that has just calved. Normally it drops within about 12 hours",
+        "author": "Larry Lamsa",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://www.flickr.com/photos/22191277@N03/49739793072"
       }
     ],
     "rabbits/gut-stasis": [
@@ -3021,6 +3173,22 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11851622/"
+      },
+      {
+        "src": "/images/animal-health/pigs/poor-sow-fertility-4.webp",
+        "caption": "Stillborn and mummified piglets of different sizes from one litter, a sign of parvovirus",
+        "author": "Chang et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13799074/"
+      },
+      {
+        "src": "/images/animal-health/pigs/poor-sow-fertility-5.webp",
+        "caption": "Post-mortem: a womb full of dark, dried-up (mummified) piglets that died early from parvovirus",
+        "author": "Garcia-Morante et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7285602/"
       }
     ],
     "sheep/fly-strike": [
@@ -3051,14 +3219,6 @@
     ],
     "sheep/nairobi-sheep-disease": [
       {
-        "src": "/images/animal-health/sheep/nairobi-sheep-disease-2.webp",
-        "caption": "Brown ear ticks, which spread Nairobi sheep disease, packed inside an ear (in a calf; check inside sheep's ears the same way)",
-        "author": "Alan R Walker",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source": "https://commons.wikimedia.org/wiki/File:Rhipicephalus-appendiculatus-calf-ear.jpg"
-      },
-      {
         "src": "/images/animal-health/sheep/nairobi-sheep-disease-3.webp",
         "caption": "An aborted lamb. Pregnant ewes often abort when they catch Nairobi sheep disease (this one had another cause)",
         "author": "Ebid et al.",
@@ -3073,6 +3233,14 @@
         "license": "CC BY-SA 3.0",
         "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
         "source": "https://commons.wikimedia.org/wiki/File:Pesse_bedots_Berrichi_biesse_fritches.jpg"
+      },
+      {
+        "src": "/images/animal-health/sheep/nairobi-sheep-disease-5.webp",
+        "caption": "Prevention: a dip bath kills the ticks that carry the disease (cattle here; sheep are dipped the same way)",
+        "author": "Alan R Walker",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dipbath-cattle.jpg"
       }
     ],
     "camels/tick-infestation": [
@@ -3103,14 +3271,6 @@
     ],
     "cattle/ketosis": [
       {
-        "src": "/images/animal-health/cattle/ketosis-2.webp",
-        "caption": "Off her feed: the cow stands back and leaves her ration",
-        "author": "Abramowicz et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12784716/"
-      },
-      {
         "src": "/images/animal-health/cattle/ketosis-3.webp",
         "caption": "Body condition from too thin (left) to too fat (right). Cows too fat at calving are most at risk",
         "author": "Dandıl et al.",
@@ -3125,6 +3285,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13013251/"
+      },
+      {
+        "src": "/images/animal-health/cattle/ketosis-5.webp",
+        "caption": "A cow that lost weight very fast in the second week after calving",
+        "author": "Daradics et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8705694/"
       }
     ],
     "cattle/heat-stress": [
@@ -3207,19 +3375,19 @@
     ],
     "pigs/iron-deficiency-anaemia": [
       {
-        "src": "/images/animal-health/pigs/iron-deficiency-anaemia-2.webp",
-        "caption": "Chalk-white skin from lack of blood (in a sow that bled after farrowing). Anaemic piglets go this pale",
-        "author": "Grahofer et al.",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13023149/"
-      },
-      {
         "src": "/images/animal-health/pigs/iron-deficiency-anaemia-3.webp",
         "caption": "For comparison: healthy piglets, pink and sucking strongly",
         "author": "w:zh:User:Dingar",
         "license": "Public domain",
         "source": "https://commons.wikimedia.org/wiki/File:Lactation_Sow.JPG"
+      },
+      {
+        "src": "/images/animal-health/pigs/iron-deficiency-anaemia-4.webp",
+        "caption": "Piglets kept on bare metal or concrete get no iron from soil, so they need iron in the first days of life",
+        "author": "Alisha Vargas from Reno, NV, US",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=6498410"
       }
     ],
     "poultry/egg-binding": [
@@ -3238,6 +3406,14 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7393890/"
+      },
+      {
+        "src": "/images/animal-health/poultry/egg-binding-4.webp",
+        "caption": "An egg-bound hen held in a bath of warm water to relax her muscles and help the egg pass",
+        "author": "mazaletel",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://www.flickr.com/photos/38928586@N07/6033583571"
       }
     ],
     "rabbits/overgrown-teeth": [
@@ -3256,16 +3432,50 @@
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
         "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5277021/"
+      },
+      {
+        "src": "/images/animal-health/rabbits/overgrown-teeth-4.webp",
+        "caption": "Prevention: plenty of hay. Chewing it all day wears the teeth down",
+        "author": "marlenedd",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "source": "https://www.flickr.com/photos/24241643@N00/4976541023"
       }
     ],
     "goats/coccidiosis": [
       {
-        "src": "/images/animal-health/goats/coccidiosis-2.webp",
-        "caption": "Watery diarrhoea soiling the hindquarters (this goat had PPR; coccidiosis soils kids the same way)",
-        "author": "photographed by Dr Berrichi, pedagogical arrows by User:Lucyin",
+        "src": "/images/animal-health/goats/coccidiosis-3.webp",
+        "caption": "Diarrhoea running down the back legs of a goat (this one had PPR; coccidiosis looks the same from behind)",
+        "author": "Asil et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13431533/",
+        "position": "bottom"
+      },
+      {
+        "src": "/images/animal-health/goats/coccidiosis-4.webp",
+        "caption": "Dung-soaked tail and back legs, the easiest sign to spot (in a calf; kids look the same)",
+        "author": "Cho et al.",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12866565/"
+      }
+    ],
+    "rabbits/heat-stress": [
+      {
+        "src": "/images/animal-health/rabbits/heat-stress-2.webp",
+        "caption": "Prevention: cool, clean water at all times. Check that the drinker works every day",
+        "author": "Adamantios",
         "license": "CC BY-SA 3.0",
-        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
-        "source": "https://commons.wikimedia.org/wiki/File:Pesse_bedots_Berrichi_biesse_fritches.jpg"
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=1310823"
+      },
+      {
+        "src": "/images/animal-health/rabbits/heat-stress-3.webp",
+        "caption": "Prevention: an airy wire-sided pen with shade and grass, out of the direct sun",
+        "author": "USDAgov",
+        "license": "Public domain",
+        "source": "https://www.flickr.com/photos/41284017@N08/5708433283"
       }
     ]
   }

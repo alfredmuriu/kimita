@@ -11,6 +11,8 @@ interface GalleryPhoto {
   caption: string
   /** Defaults to "<name>: <caption>". */
   alt?: string
+  /** Which end of a tall photo to keep when the grid crops it; the centre by default. */
+  position?: 'top' | 'bottom'
 }
 
 export default function PhotoGallery({ photos, name }: { photos: GalleryPhoto[]; name: string }) {
@@ -42,7 +44,7 @@ export default function PhotoGallery({ photos, name }: { photos: GalleryPhoto[];
         {photos.map((p, i) => (
           <figure key={p.src} className={styles.galleryItem}>
             <button type="button" onClick={() => setOpen(i)} aria-label={`Enlarge: ${p.caption}`}>
-              <img src={p.src} alt={p.alt ?? `${name}: ${p.caption}`} loading={i === 0 ? 'eager' : 'lazy'} width={960} height={720} />
+              <img src={p.src} alt={p.alt ?? `${name}: ${p.caption}`} loading={i === 0 ? 'eager' : 'lazy'} width={960} height={720} style={p.position && { objectPosition: p.position }} />
             </button>
             <figcaption>{p.caption}</figcaption>
           </figure>

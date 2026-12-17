@@ -94,7 +94,7 @@ export function ConditionImage({ c, eager = false }: { c: Pick<ConditionCard, 'p
   }
   return (
     <>
-      <img src={c.image} alt={`${c.name}: ${c.look}`} loading={eager ? 'eager' : 'lazy'} width={960} height={720} />
+      <img src={c.image} alt={`${c.name}: ${c.credit?.caption ?? c.look}`} loading={eager ? 'eager' : 'lazy'} width={960} height={720} />
     </>
   )
 }
